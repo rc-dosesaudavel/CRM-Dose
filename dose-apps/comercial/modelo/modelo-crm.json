@@ -1,5 +1,5 @@
 {
-  "versao": "0.1.0",
+  "versao": "0.2.0",
   "atualizadoEm": "2026-12-17",
   "app": {
     "displayName": "Dose Comercial",
@@ -333,6 +333,41 @@
         "color": "green"
       },
       {
+        "value": "ACOMP_90D",
+        "label": "Acompanhamento 90 dias (R$ 397)",
+        "color": "purple"
+      },
+      {
+        "value": "ACOMP_90D_BASICO",
+        "label": "Acompanhamento 90 dias, degrau (R$ 127, sem dieta personalizada)",
+        "color": "iris"
+      },
+      {
+        "value": "ACOMP_30D",
+        "label": "Acompanhamento 30 dias (downsell R$ 147)",
+        "color": "plum"
+      },
+      {
+        "value": "CONSULTA_INDIVIDUAL",
+        "label": "Consulta individual (R$ 1.497 / 1.297 / 997)",
+        "color": "pink"
+      },
+      {
+        "value": "SUPER_COMBO",
+        "label": "Super Combo (R$ 197)",
+        "color": "amber"
+      },
+      {
+        "value": "RITUAL_CHAS",
+        "label": "Ritual dos Chás (R$ 37, Instagram)",
+        "color": "turquoise"
+      },
+      {
+        "value": "FORMULA_MANIPULADOS",
+        "label": "Fórmula de Manipulados (R$ 97)",
+        "color": "yellow"
+      },
+      {
         "value": "OUTRO",
         "label": "Outro",
         "color": "gray"
@@ -348,6 +383,11 @@
         "value": "BRAIP",
         "label": "Braip",
         "color": "blue"
+      },
+      {
+        "value": "ASSINY",
+        "label": "Assiny",
+        "color": "purple"
       },
       {
         "value": "OUTRO",
@@ -375,6 +415,11 @@
         "value": "MANUAL",
         "label": "Manual",
         "color": "gray"
+      },
+      {
+        "value": "MIGRACAO_GHL",
+        "label": "Migração do GHL",
+        "color": "orange"
       }
     ],
     "etapasComercial": [
@@ -401,6 +446,11 @@
         "label": "Proposta recebida",
         "color": "purple",
         "descricao": "A lead abriu ou respondeu à condição"
+      },
+      {
+        "value": "LINK_ENVIADO",
+        "label": "Link de pagamento enviado",
+        "color": "amber"
       },
       {
         "value": "GANHA",
@@ -445,6 +495,46 @@
         "value": "RECEPTIVO_CONTEUDO_PRODUTO",
         "label": "Receptivo: viu conteúdo de produto",
         "color": "green"
+      },
+      {
+        "value": "FRONT_23H",
+        "label": "Front 23h: comprou o front e recebeu o disparo",
+        "color": "blue"
+      },
+      {
+        "value": "AREA_MEMBROS_THERMO",
+        "label": "Área de membros: Thermo Dose",
+        "color": "red"
+      },
+      {
+        "value": "AREA_MEMBROS_DOSE_VIDA",
+        "label": "Área de membros: Dose Vida",
+        "color": "green"
+      },
+      {
+        "value": "CONSULTA_INDIVIDUAL",
+        "label": "Pediu consulta individual",
+        "color": "pink"
+      },
+      {
+        "value": "POS_WEBINAR",
+        "label": "Pós-webinário (kit)",
+        "color": "purple"
+      },
+      {
+        "value": "RECUPERACAO_SUPER_COMBO",
+        "label": "Recuperação: Super Combo",
+        "color": "amber"
+      },
+      {
+        "value": "INSTAGRAM_DIRECT",
+        "label": "Direct do Instagram",
+        "color": "turquoise"
+      },
+      {
+        "value": "POS_SUPORTE",
+        "label": "Pós-suporte (dia seguinte)",
+        "color": "sky"
       }
     ],
     "rotasSdr": [
@@ -545,6 +635,24 @@
         "label": "Dado inválido",
         "color": "brown",
         "descricao": "Dono: formulário"
+      },
+      {
+        "value": "JA_E_CLIENTE",
+        "label": "Já é cliente",
+        "color": "green",
+        "descricao": "Dono: trava de oferta"
+      },
+      {
+        "value": "SAUDE_SEM_OFERTA",
+        "label": "Condição de saúde sem oferta",
+        "color": "pink",
+        "descricao": "Dono: regra de oferta; nunca registrar a condição"
+      },
+      {
+        "value": "NAO_REGISTRADO",
+        "label": "Não registrado (só migração)",
+        "color": "gray",
+        "descricao": "Dono: migração do GHL; não usar no dia a dia"
       }
     ],
     "fontesRegistro": [
@@ -825,6 +933,11 @@
         "value": "METEORICO",
         "label": "Meteórico",
         "color": "amber"
+      },
+      {
+        "value": "SUPORTE",
+        "label": "Suporte",
+        "color": "sky"
       }
     ],
     "statusCompra": [
@@ -861,7 +974,8 @@
       "escreve": "sb",
       "regra": "UUID da pessoa no Supabase da monetização; elo com o registro completo",
       "icon": "IconDatabase",
-      "universalIdentifier": "422cd382-0271-4d85-89bf-2a73bd39cd14"
+      "universalIdentifier": "422cd382-0271-4d85-89bf-2a73bd39cd14",
+      "unico": true
     },
     {
       "objeto": "person",
@@ -898,6 +1012,19 @@
       "regra": "Conversa do agente de Suporte ou do SDR",
       "icon": "IconMessages",
       "universalIdentifier": "e91682ff-812f-4694-afcd-5e9c09f9e73e"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Identificação",
+      "name": "idGhl",
+      "label": "ID no GHL",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "n8n",
+      "regra": "Id do contato no GHL; usado na migração e na convivência",
+      "icon": "IconId",
+      "unico": true,
+      "universalIdentifier": "7b34932d-cc1d-4303-8fc2-53a21e07ae0c"
     },
     {
       "objeto": "person",
@@ -1382,7 +1509,14 @@
         "COMBO_RECUPERACAO": "615995bf-2aeb-436f-ac02-2447d47062fd",
         "THERMO_DOSE": "f7a2b355-eb66-4623-8655-cdacaf21e4c8",
         "DOSE_VIDA": "efeffa64-8dda-40cd-8a8d-037e8ed6afba",
-        "OUTRO": "05742bcd-c215-4cf2-8304-46360cff12e0"
+        "OUTRO": "05742bcd-c215-4cf2-8304-46360cff12e0",
+        "ACOMP_90D": "f3adc536-a7d5-455b-b3ae-951875b5a7ab",
+        "ACOMP_90D_BASICO": "55c5f6b7-2ef8-4159-a123-4aa9e4454481",
+        "ACOMP_30D": "6c4eaa72-ca1a-4e97-a59e-cad109c46c8b",
+        "CONSULTA_INDIVIDUAL": "1dca48b0-3531-417d-af96-2baff6a3c59c",
+        "SUPER_COMBO": "495b9fbb-0a43-4092-bdae-62159711c485",
+        "RITUAL_CHAS": "87150d24-1a36-4f38-a31c-68e1e2bbe475",
+        "FORMULA_MANIPULADOS": "a132f55b-75a7-43fe-99a9-8dcedf814afc"
       }
     },
     {
@@ -1403,7 +1537,14 @@
         "COMBO_RECUPERACAO": "820ca441-8649-4899-835e-040c0a94bfd5",
         "THERMO_DOSE": "399ba6e9-7fd5-4b09-93b5-b1f3001fa5b1",
         "DOSE_VIDA": "e601f5e6-c573-459b-8f80-2802f362dbd4",
-        "OUTRO": "1f6bb318-af19-4ed0-806e-387e6285472e"
+        "OUTRO": "1f6bb318-af19-4ed0-806e-387e6285472e",
+        "ACOMP_90D": "d99a193e-85c3-4bb6-aa5e-875b04fab5c7",
+        "ACOMP_90D_BASICO": "25ed1aaf-c8ab-4a97-8d0a-4723592ee377",
+        "ACOMP_30D": "d7a2658e-eb5a-4c69-b66b-c4a5d39a3ba5",
+        "CONSULTA_INDIVIDUAL": "aae8ae8e-e3ad-4ca3-8885-ceb6755b4451",
+        "SUPER_COMBO": "154ddd82-a0ac-4d93-89cf-61a571ebf780",
+        "RITUAL_CHAS": "d9279b8f-d3db-4e93-a2bf-2dc5a658d718",
+        "FORMULA_MANIPULADOS": "865ac24d-57af-4bb2-a530-310f4f931841"
       }
     },
     {
@@ -1424,7 +1565,14 @@
         "COMBO_RECUPERACAO": "7790352f-836b-423d-b875-b3a71fbd3604",
         "THERMO_DOSE": "77730772-4fe2-4669-9d48-f5b78d04afd1",
         "DOSE_VIDA": "82e86c98-269f-46c5-bf36-57780849dfa2",
-        "OUTRO": "0e1b5eca-db91-4f56-87cb-a1c52cec9216"
+        "OUTRO": "0e1b5eca-db91-4f56-87cb-a1c52cec9216",
+        "ACOMP_90D": "0a49c60d-da9b-4517-a0d2-d55747bc0d27",
+        "ACOMP_90D_BASICO": "b9827cad-c76f-4c41-a0a7-a5c814ee4fe4",
+        "ACOMP_30D": "db34e3e8-9888-4731-954b-d1ad40aa1b98",
+        "CONSULTA_INDIVIDUAL": "d55d767f-f368-4756-932b-7e7558f9fafa",
+        "SUPER_COMBO": "d430da57-3cbe-4224-acc7-8fc6a105adfe",
+        "RITUAL_CHAS": "2fe02fc2-9db9-45d5-ba30-6bad0a3ae5df",
+        "FORMULA_MANIPULADOS": "52a27572-4447-445d-84e0-060fc935562b"
       }
     },
     {
@@ -1466,7 +1614,8 @@
       "opcaoUids": {
         "HOTMART": "3ec7b494-0fbc-4e62-80d2-555146ab5aeb",
         "BRAIP": "1c35de12-4ef9-44f6-883b-a6ec1f76b247",
-        "OUTRO": "d1c2cde2-8497-454c-b57e-f1497fdf3b0f"
+        "OUTRO": "d1c2cde2-8497-454c-b57e-f1497fdf3b0f",
+        "ASSINY": "18ebb1c5-7e24-469f-b328-94c4adaa57d1"
       }
     },
     {
@@ -1521,7 +1670,8 @@
         "N8N_SYNC": "8a0922a1-9df7-430c-8462-dd9987da25c4",
         "N8N_LOTE": "f306e819-67f2-4ddb-aae2-96dd5d255278",
         "AGENTE_IA": "539722ab-82ba-43e6-b75f-d9ef19362c40",
-        "MANUAL": "6211866a-bca3-4806-99af-2c4d4a46c7bd"
+        "MANUAL": "6211866a-bca3-4806-99af-2c4d4a46c7bd",
+        "MIGRACAO_GHL": "25d1b063-c2c8-42ed-9b3d-e9a45564b6c1"
       }
     },
     {
@@ -1543,7 +1693,8 @@
         "CONECTADA": "3942bc75-107b-4340-8c79-16515c764ae7",
         "PROPOSTA_RECEBIDA": "b7e63206-6e7b-410d-9558-e49f2864a62a",
         "GANHA": "ea7d5a96-cd0b-435e-940b-a785fb700503",
-        "PERDIDA": "acee868c-e808-46b4-8c11-8b64b625a9e0"
+        "PERDIDA": "acee868c-e808-46b4-8c11-8b64b625a9e0",
+        "LINK_ENVIADO": "dae9f358-9ff5-4820-ae7e-9843abf049f6"
       }
     },
     {
@@ -1564,7 +1715,15 @@
         "WEB_CHECKOUT_ABANDONADO": "69749dcb-f2c0-404c-81f2-e423ee364ec7",
         "WEB_NAO_COMPARECEU_2D": "b5cfd465-e184-47b6-8895-6e4a3cfe4c30",
         "UPSELL_NAO_COMPROU": "06b57b1a-68d5-4889-bddd-9a69281732b2",
-        "RECEPTIVO_CONTEUDO_PRODUTO": "32b6b41c-3547-4777-af68-f6697d32b0f8"
+        "RECEPTIVO_CONTEUDO_PRODUTO": "32b6b41c-3547-4777-af68-f6697d32b0f8",
+        "FRONT_23H": "4d492101-efba-4b9e-8cc1-a3a6b9da8277",
+        "AREA_MEMBROS_THERMO": "e2214ae4-f08f-4372-bfd0-8b453ba6083f",
+        "AREA_MEMBROS_DOSE_VIDA": "0382e5c5-02d3-4b23-863a-d23464e5d43d",
+        "CONSULTA_INDIVIDUAL": "8b4345c0-0e88-4a77-84ac-3c1a6ea9a785",
+        "POS_WEBINAR": "f94c1926-72cb-446b-b6a7-cf03846db457",
+        "RECUPERACAO_SUPER_COMBO": "2f6cab2c-3806-4c1d-888e-3aaadde5a554",
+        "INSTAGRAM_DIRECT": "cf574230-a6bb-409c-a2d0-28c09a434e03",
+        "POS_SUPORTE": "0f3d421c-97b4-4291-878e-cd31c64e086f"
       }
     },
     {
@@ -1624,7 +1783,14 @@
         "COMBO_RECUPERACAO": "e2cc52c4-5f9b-46d2-98dd-8a58155758b0",
         "THERMO_DOSE": "a96dbe58-545b-4526-a9a3-8ecb9c9989fc",
         "DOSE_VIDA": "b03c60fd-8673-4b14-8c3e-159830aa765a",
-        "OUTRO": "127e54d2-4163-498d-bb02-957613287365"
+        "OUTRO": "127e54d2-4163-498d-bb02-957613287365",
+        "ACOMP_90D": "05d0a39f-9989-4bac-8cc0-1c5602f31019",
+        "ACOMP_90D_BASICO": "58c6d3d9-15c9-412a-a284-718114594a69",
+        "ACOMP_30D": "f7e50e08-2888-4e83-9bcb-1e26cade8174",
+        "CONSULTA_INDIVIDUAL": "afe5f4f5-df11-441c-b182-d4778055ce6b",
+        "SUPER_COMBO": "c89b033c-eef1-4c16-9372-646866cc7c28",
+        "RITUAL_CHAS": "a75950d3-218f-4f89-bbad-9eefbc5166e7",
+        "FORMULA_MANIPULADOS": "0d2e2ab0-f0bf-4b10-8af8-6022e0549c0b"
       }
     },
     {
@@ -1638,6 +1804,42 @@
       "regra": "A primeira oferta do Comercial nunca contradiz este valor",
       "icon": "IconCurrencyReal",
       "universalIdentifier": "484afbc4-2b70-4b0b-8f22-584ccef13647"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comValoresEnviadosEm",
+      "label": "Valores enviados em",
+      "tipo": "DATE_TIME",
+      "tempo": "primeiro",
+      "escreve": "n8n",
+      "regra": "Primeira vez que a lead recebeu o preço (etiqueta valores-enviados no Chatwoot)",
+      "icon": "IconCurrencyReal",
+      "universalIdentifier": "17f2c559-c3f2-48ed-82e6-c16872e2863c"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comLinkEnviadoEm",
+      "label": "Link enviado em",
+      "tipo": "DATE_TIME",
+      "tempo": "primeiro",
+      "escreve": "n8n",
+      "regra": "Primeiro link de pagamento enviado (etiqueta link-pagamento no Chatwoot)",
+      "icon": "IconLink",
+      "universalIdentifier": "6d0ae38b-878f-4b8e-b719-21613d4a53d1"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comDataPrometida",
+      "label": "Data prometida de pagamento",
+      "tipo": "DATE",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "Data que a lead combinou para pagar; substitui o lembrete de data",
+      "icon": "IconCalendarDue",
+      "universalIdentifier": "79a45be2-846e-4a0b-84ae-78e4c0ca4717"
     },
     {
       "objeto": "opportunity",
@@ -1754,7 +1956,10 @@
         "SEM_AUTORIDADE": "3a8dcf7a-6800-48a1-bf2b-be7de6cd21ff",
         "ESCOLHEU_CONCORRENTE": "45042c54-f614-4036-8af1-0381548fc8f8",
         "SEM_RESPOSTA": "46ac8a0b-28a8-4062-93e8-462834b00a39",
-        "DADO_INVALIDO": "36e13a5d-4409-433c-94b6-2e5429cf173a"
+        "DADO_INVALIDO": "36e13a5d-4409-433c-94b6-2e5429cf173a",
+        "JA_E_CLIENTE": "caa5d79c-eeea-403c-9751-df78d7ad4ddb",
+        "SAUDE_SEM_OFERTA": "14185e8c-9018-4dbe-927a-58822ae2bd9c",
+        "NAO_REGISTRADO": "f1f69321-68f3-4a40-b131-4cb4e96e6a26"
       }
     },
     {
@@ -1768,6 +1973,18 @@
       "regra": "Vira lista quando o catálogo de objeções fechar",
       "icon": "IconMessageReport",
       "universalIdentifier": "20f8f828-646b-41cd-b5e4-ffa252ae3703"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comMotivoGanho",
+      "label": "Motivo do ganho",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "O que fez a lead comprar; alimenta o leadscore junto com o motivo de perda",
+      "icon": "IconTrophy",
+      "universalIdentifier": "b7c514c1-408f-4777-858a-11bce3e08c89"
     },
     {
       "objeto": "opportunity",
@@ -1786,6 +2003,19 @@
         "CONVERSA": "4cf4d0bd-64b9-4525-b8fd-7bbafa762b69",
         "LIGACAO": "dfb60edf-8747-41a9-ba2c-61d38c8122de"
       }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "idGhlOportunidade",
+      "label": "ID da oportunidade no GHL",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "n8n",
+      "regra": "Id da oportunidade no GHL; usado na migração e na convivência",
+      "icon": "IconId",
+      "unico": true,
+      "universalIdentifier": "60f9bca7-b589-495c-a327-c2580ec0fa3b"
     },
     {
       "objeto": "eventoJornada",
@@ -1897,9 +2127,10 @@
       "tipo": "TEXT",
       "tempo": "primeiro",
       "escreve": "sb",
-      "regra": "Trava de idempotência: fonte + ID externo nunca repete",
+      "regra": "Trava de idempotência no formato FONTE:id (ex.: HOTMART:HP123); nunca repete",
       "icon": "IconKey",
-      "universalIdentifier": "e422a32e-bd92-4862-b804-37a29934540f"
+      "universalIdentifier": "e422a32e-bd92-4862-b804-37a29934540f",
+      "unico": true
     },
     {
       "objeto": "eventoJornada",
@@ -1931,7 +2162,14 @@
         "COMBO_RECUPERACAO": "94c957d3-6c63-46ad-9a97-80b7c389da1a",
         "THERMO_DOSE": "f58c294e-ffe3-4819-98cf-5b3f638833d2",
         "DOSE_VIDA": "eb0688a6-0837-4c5e-ae34-e6ad76ca14cf",
-        "OUTRO": "a4091d63-62dc-4633-95a9-e3ac36f6056a"
+        "OUTRO": "a4091d63-62dc-4633-95a9-e3ac36f6056a",
+        "ACOMP_90D": "67d1d02b-7ead-434a-96b5-4335d42dbdc5",
+        "ACOMP_90D_BASICO": "80b547f3-d0d3-4b47-a115-a5534580dc0d",
+        "ACOMP_30D": "58caf72d-2c04-44a6-a2d5-4f7ba7c5d2df",
+        "CONSULTA_INDIVIDUAL": "2d4312fc-1e07-4ea4-b525-85e7399aa32c",
+        "SUPER_COMBO": "a482b58f-a003-4cd4-970e-d567bb0af238",
+        "RITUAL_CHAS": "cf3da0ce-cf19-44d0-b37c-7f16ae7682fc",
+        "FORMULA_MANIPULADOS": "53913853-d5a3-4a02-a0dd-686719118d53"
       }
     },
     {
@@ -1952,7 +2190,8 @@
         "WEBINARIO": "3175415b-1b0d-4f55-9ba4-a4c06eaf89da",
         "RECUPERACAO": "294529db-46d0-4fea-9f46-2c1e2b5802fa",
         "COMERCIAL": "3b5510a7-1792-441d-a98f-e3e8f3590ef3",
-        "METEORICO": "01b54c72-3d97-4813-8a0b-2dc7aecc724c"
+        "METEORICO": "01b54c72-3d97-4813-8a0b-2dc7aecc724c",
+        "SUPORTE": "531647cb-b2aa-4d1e-b23b-abfdc41d7939"
       }
     },
     {
@@ -1982,7 +2221,8 @@
       "opcaoUids": {
         "HOTMART": "e4567a17-e0c0-4094-8a5f-63457e4b5356",
         "BRAIP": "45b0cd28-b85c-4666-ba03-9f5f5af6df05",
-        "OUTRO": "1f65cd6b-ff92-47ed-ab88-a7b4b37c1d55"
+        "OUTRO": "1f65cd6b-ff92-47ed-ab88-a7b4b37c1d55",
+        "ASSINY": "7f3d2f48-896b-4505-b795-8fc839b7087f"
       }
     },
     {
@@ -2027,7 +2267,8 @@
       "escreve": "sb",
       "regra": "Trava de idempotência",
       "icon": "IconKey",
-      "universalIdentifier": "175636a5-9cb2-43c0-aba1-d3d15f46dac0"
+      "universalIdentifier": "175636a5-9cb2-43c0-aba1-d3d15f46dac0",
+      "unico": true
     }
   ],
   "relacoes": [
@@ -2130,7 +2371,8 @@
         "CONECTADA": "900089c5-1fc3-486b-a831-747f9da9c6f5",
         "PROPOSTA_RECEBIDA": "4e95164a-2db6-4172-9169-05662d453e81",
         "GANHA": "4e87e931-bddc-41b5-a349-eabf2f0febd5",
-        "PERDIDA": "42b7e493-d3f9-451c-9d44-857ed5f6399f"
+        "PERDIDA": "42b7e493-d3f9-451c-9d44-857ed5f6399f",
+        "LINK_ENVIADO": "a786ed67-7726-4861-aa19-23b240fb5904"
       }
     },
     {

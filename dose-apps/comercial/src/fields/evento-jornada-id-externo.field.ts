@@ -13,7 +13,8 @@ export default defineField({
   type: FieldType.TEXT,
   name: "idExterno",
   label: "ID externo",
-  description: "Trava de idempotência: fonte + ID externo nunca repete · Tempo: primeiro. Escreve: sb.",
+  description: "Trava de idempotência no formato FONTE:id (ex.: HOTMART:HP123); nunca repete · Tempo: primeiro. Escreve: sb.",
   icon: "IconKey",
   isNullable: true,
+  isUnique: true,
 });

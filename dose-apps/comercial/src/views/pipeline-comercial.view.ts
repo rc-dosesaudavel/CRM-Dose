@@ -33,7 +33,8 @@ export default defineView({
     { universalIdentifier: 'ddd6c995-004f-4bf0-8f7e-67feb18b7d4b', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[1].value, position: 1, isVisible: true },
     { universalIdentifier: '900089c5-1fc3-486b-a831-747f9da9c6f5', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[2].value, position: 2, isVisible: true },
     { universalIdentifier: '4e95164a-2db6-4172-9169-05662d453e81', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[3].value, position: 3, isVisible: true },
-    { universalIdentifier: '4e87e931-bddc-41b5-a349-eabf2f0febd5', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[4].value, position: 4, isVisible: true },
-    { universalIdentifier: '42b7e493-d3f9-451c-9d44-857ed5f6399f', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[5].value, position: 5, isVisible: true },
+    { universalIdentifier: 'a786ed67-7726-4861-aa19-23b240fb5904', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[4].value, position: 4, isVisible: true },
+    { universalIdentifier: '4e87e931-bddc-41b5-a349-eabf2f0febd5', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[5].value, position: 5, isVisible: true },
+    { universalIdentifier: '42b7e493-d3f9-451c-9d44-857ed5f6399f', fieldValue: OPPORTUNITY_COM_ETAPA_OPTIONS[6].value, position: 6, isVisible: true },
   ],
 });

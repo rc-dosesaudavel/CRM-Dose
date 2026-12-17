@@ -12,8 +12,9 @@ export const OPPORTUNITY_COM_ETAPA_OPTIONS = [
   { id: '65c9e262-4174-43c4-965c-070ab88bd239', value: 'CONTATADA', label: "Contatada", position: 1, color: 'sky' as const, description: "Primeira tentativa de contato registrada" },
   { id: '3942bc75-107b-4340-8c79-16515c764ae7', value: 'CONECTADA', label: "Conectada", position: 2, color: 'blue' as const, description: "A lead respondeu" },
   { id: 'b7e63206-6e7b-410d-9558-e49f2864a62a', value: 'PROPOSTA_RECEBIDA', label: "Proposta recebida", position: 3, color: 'purple' as const, description: "A lead abriu ou respondeu à condição" },
-  { id: 'ea7d5a96-cd0b-435e-940b-a785fb700503', value: 'GANHA', label: "Ganha", position: 4, color: 'green' as const, description: "Pagamento aprovado confirmado pelo checkout" },
-  { id: 'acee868c-e808-46b4-8c11-8b64b625a9e0', value: 'PERDIDA', label: "Perdida", position: 5, color: 'red' as const, description: "Motivo de perda obrigatório" },
+  { id: 'dae9f358-9ff5-4820-ae7e-9843abf049f6', value: 'LINK_ENVIADO', label: "Link de pagamento enviado", position: 4, color: 'amber' as const },
+  { id: 'ea7d5a96-cd0b-435e-940b-a785fb700503', value: 'GANHA', label: "Ganha", position: 5, color: 'green' as const, description: "Pagamento aprovado confirmado pelo checkout" },
+  { id: 'acee868c-e808-46b4-8c11-8b64b625a9e0', value: 'PERDIDA', label: "Perdida", position: 6, color: 'red' as const, description: "Motivo de perda obrigatório" },
 ];
 
 export default defineField({
