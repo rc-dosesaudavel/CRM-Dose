@@ -16,8 +16,11 @@ Você vai preparar o CRM Comercial da Dose Saudável. O CRM é o Twenty (open so
    - `docs/dose-comercial/04-decisoes.md`
    - `docs/dose-comercial/referencias/` (os documentos de origem)
    - `dose-apps/comercial/README.md` e `modelo/modelo-crm.json`
+   - `docs-dose/PASSAGEM.md` e `docs-dose/PENDENTES.md` (estado deixado pela sessão de estudo de 17/12)
+   - `docs-dose/11-operacao-atual-e-encaixe-no-twenty.md` e `docs-dose/12-plano-migracao-ghl-e-integracao.md`; consulte 04, 05, 09 e 10 quando a tarefa pedir
    - No `ds-revenue-dash`: `docs/decisoes.md`, `docs/sistemas/dados.md`, `docs/sistemas/n8n.md`, `docs/sistemas/hotwebinar.md` e os docs 11, 12, 37 e 38.
-3. Em conflito: `ds-revenue-dash/docs/decisoes.md` vence; depois o documento-mestre deste repo. Conflito não registrado → me pergunte.
+3. Em conflito: `ds-revenue-dash/docs/decisoes.md` vence; depois `docs/dose-comercial/` e `dose-apps/comercial/` (o modelo oficial); por último as propostas de `docs-dose/`. Conflito não registrado → me pergunte.
+4. Já decidido em 17/12: o Twenty vai para produção, em instalação própria na VPS da Dose, e substitui o GHL como mesa do Comercial.
 
 ## Regras que não caem
 
@@ -31,7 +34,7 @@ Você vai preparar o CRM Comercial da Dose Saudável. O CRM é o Twenty (open so
 
 ## Tarefa 1 — Identificar (só leitura)
 
-Monte `docs/dose-comercial/05-mapa-de-fontes.md`: para **cada campo do dicionário**, diga de onde o dado vem hoje.
+Monte `docs/dose-comercial/06-mapa-de-fontes.md`: para **cada campo do dicionário**, diga de onde o dado vem hoje. Aproveite o que já está em `docs-dose/11` e `docs-dose/12` (etiquetas do GHL → campos, funil real, conflitos): cite, não refaça.
 
 | Campo do CRM | Fonte (sistema) | Tabela/coluna, webhook ou fluxo n8n | Existe hoje? (sim / parcial / não) | Observação |
 
@@ -52,6 +55,7 @@ No fim do arquivo, liste **lacunas**: campos sem fonte, eventos que ninguém cap
 
 Com o mapa pronto, proponha as mudanças no modelo seguindo `03-rotina-de-atualizacao.md`:
 
+- Inclua a Fase 1 do `docs-dose/12` que mexe no modelo (`idGhl`, `idGhlOportunidade`, origem `MIGRACAO_GHL`, motivo de perda migrado, campos únicos) e concilie com a operação descrita no doc 11.
 - Feche as listas em aberto com dados reais: `produtos`, `faixasEtarias`, e transforme `quaObjetivoDeclarado` em lista se o quiz tiver categorias fechadas.
 - Campo sem fonte possível: proponha manter (preenchido no futuro) ou retirar, com o motivo.
 - Rode `node scripts/gerar-modelo.mjs` e `npm run typecheck` em `dose-apps/comercial`.
@@ -60,7 +64,7 @@ Com o mapa pronto, proponha as mudanças no modelo seguindo `03-rotina-de-atuali
 
 ## Tarefa 3 — Preparar a configuração (sem executar na VPS)
 
-Escreva `docs/dose-comercial/06-runbook-implantacao.md` com o passo a passo que eu e o Vitor vamos executar:
+Escreva `docs/dose-comercial/07-runbook-implantacao.md` com o passo a passo que eu e o Vitor vamos executar. Parta de `docs-dose/09-self-host-e-operacao.md`:
 
 1. Twenty na VPS da Dose com o Docker Compose de `packages/twenty-docker`: requisitos da máquina, variáveis de ambiente (só os nomes, nunca valores), domínio, HTTPS, backup diário do Postgres e como atualizar a versão.
 2. Workspace da Dose, convite do Thiago e do Giovanni, papel de cada um (vendedor não apaga registro nem edita campos que vêm do Supabase).
@@ -71,7 +75,7 @@ Se você tiver uma instância de teste do Twenty disponível, rode `twenty app p
 
 ## Tarefa 4 — Especificar a integração
 
-Escreva `docs/dose-comercial/07-integracao-n8n.md` com os fluxos do n8n, seguindo o contrato da seção 7 do documento-mestre:
+Escreva `docs/dose-comercial/08-integracao-n8n.md` com os fluxos do n8n, seguindo o contrato da seção 7 do documento-mestre e o plano do `docs-dose/12`. Atenção ao `docs-dose/05`: o webhook de saída do Twenty não tem retentativa, então o fluxo precisa de reconciliação.
 
 1. **Supabase → CRM (tempo real):** pessoa (upsert por e-mail, depois telefone), Evento da jornada e Compra, com idempotência por fonte + ID externo.
 2. **Supabase → CRM (lote diário):** score, faixa e `engResumoJornada`, só de quem mudou.
@@ -81,5 +85,8 @@ Escreva `docs/dose-comercial/07-integracao-n8n.md` com os fluxos do n8n, seguind
 Para cada fluxo: gatilho, consulta de origem, campos escritos (nome da API do CRM), regra de tempo do dado (primeiro / atual / acumulado), tratamento de erro e alerta. Não crie nem publique fluxo no n8n; só especifique.
 
 ## Entrega
+
+Ao fim de cada tarefa, atualize também `docs-dose/PENDENTES.md` e `docs-dose/PASSAGEM.md`.
+
 
 Ao terminar cada tarefa, me mande um resumo curto: o que achou, o que ficou faltando e o que precisa de decisão minha. Pare no fim de cada tarefa e espere meu ok antes da próxima.

@@ -3,8 +3,8 @@
 Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto — dono`.
 
 ## Decisões do Raphael
-- [ ] Usar o Twenty em produção, ou só como referência de estudo? — define tudo abaixo — Raphael
-- [ ] Nuvem (twenty.com) ou instalação própria (VPS ou Railway)? — custo × controle; o MCP e os webhooks exigem URL pública — Raphael
+- [x] Usar o Twenty em produção — decidido em 17/12: sim, substitui o GHL como mesa do Comercial
+- [x] Nuvem ou instalação própria — decidido em 17/12: instalação própria na VPS da Dose
 - [ ] Aprovar o blueprint ([10-blueprint-crm-dose.md](10-blueprint-crm-dose.md)) e registrar em `ds-revenue-dash/docs/decisoes.md` — Raphael
 - [ ] Qual conta Claude mantém este repo? A REGRA-AGENTES exige monetizacao@dosesaudavel.com; a análise de 17/12/2026 foi feita em outra conta, por exceção autorizada — Raphael
 
@@ -23,6 +23,6 @@ Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto �
 - [ ] Verificar os planos e preços atuais da nuvem (row-level, validation rules e roles personalizadas para API keys são do plano Organization)
 
 ## Próximas entregas possíveis
-- [ ] App `twenty-sdk` com o blueprint (objetos, campos, views, roles) num repositório próprio — código, então branch + PR
+- [x] App `twenty-sdk` com o modelo — feito em `dose-apps/comercial` (modelo 0.1.0); próximos passos no prompt `docs/dose-comercial/05-prompt-claude-dose.md`
 - [ ] Fluxo n8n de referência: webhook do Twenty → validação HMAC → Supabase, com reconciliação
 - [ ] Ambiente local de teste (Docker Compose) para validar o blueprint sem tocar em produção
