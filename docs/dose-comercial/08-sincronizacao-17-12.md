@@ -32,7 +32,7 @@ O zip trouxe a documentação do Comercial e do Suporte (retrato de 15/12), o ma
 
 ## 4. Onde o zip diverge dos documentos deste repositório
 
-Com o ok do Raphael (17/12, "pode atualizar tudo"), o documento-mestre foi atualizado com estes fatos e o modelo 0.2.0 (PR 6) passou a cobri-los.
+Com o ok do Raphael (17/12, "pode atualizar tudo"), o documento-mestre foi atualizado com estes fatos e o modelo 0.2.0 (PR 7) passou a cobri-los.
 
 | Documento-mestre diz | O zip (15/12) e o n8n mostram |
 |---|---|
@@ -55,7 +55,7 @@ Com o ok do Raphael (17/12, "pode atualizar tudo"), o documento-mestre foi atual
 
 ## 6. O que isso mudou nas tarefas seguintes
 
-- **Tarefa 2 (modelo 0.2.0, PR 6):** incluídos etiqueta ou etapa vinda do Chatwoot, motivo de ganho além do de perda, versão do script/disparo (A/B), marcador de compradora do 90D e lista de produtos com os preços da seção 4.
+- **Tarefa 2 (modelo 0.2.0, PR 7):** incluídos etiqueta ou etapa vinda do Chatwoot, motivo de ganho além do de perda, versão do script/disparo (A/B), marcador de compradora do 90D e lista de produtos com os preços da seção 4.
 - **Tarefa 4 ([07-integracao-n8n.md](07-integracao-n8n.md)):** a fonte de conversa é o Chatwoot (caixas 4 do comercial e a21c do suporte), não o GHL; o lead score continua parado em 18/10.
 
 ## 7. Precisa do Raphael

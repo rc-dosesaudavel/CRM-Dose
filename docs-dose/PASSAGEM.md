@@ -1,7 +1,7 @@
 # Passagem — CRM da DOSE (Twenty): estado e próximas tarefas
 
 > **Para a próxima conta ou agente Claude.** Este arquivo basta para continuar sem a conversa original.
-> Última atualização: **17/12/2026, noite** (Tarefas 1 a 4 do roteiro entregues; modelo 0.2.0 no PR 6). Atualize este arquivo ao terminar cada tarefa.
+> Última atualização: **17/12/2026, noite** (Tarefas 1 a 4 do roteiro entregues; modelo 0.2.0 no PR 7). Atualize este arquivo ao terminar cada tarefa.
 
 ## Prompt para começar uma sessão nova
 Cole isto na sessão nova, aberta em `~/GitHub/DOSE/CRM-Dose`:
@@ -66,12 +66,12 @@ Conflito sem registro: perguntar ao Raphael.
 ### Sessão da noite de 17/12 (conta monetizacao@)
 - Tarefa 1: `docs/dose-comercial/05-mapa-de-fontes.md`.
 - Zip do Comercial conferido contra n8n (63 fluxos citados existem), Supabase e repo: `docs/dose-comercial/08-sincronizacao-17-12.md`; documento-mestre atualizado com a operação de 15/12 (ok do Raphael).
-- Tarefa 2: modelo **0.2.0** no PR 6 (branch `claude/project-thread-glpkpe`): gerador emite `isUnique`; 5 campos únicos; `idGhl`, `idGhlOportunidade`, `MIGRACAO_GHL`; produtos, cenários, etapa `LINK_ENVIADO`, Assiny, datas do funil e motivo de ganho. Gerador e typecheck ok. **Sem merge e sem apply.**
+- Tarefa 2: modelo **0.2.0** no PR 7 (branch `claude/project-thread-glpkpe`): gerador emite `isUnique`; 5 campos únicos; `idGhl`, `idGhlOportunidade`, `MIGRACAO_GHL`; produtos, cenários, etapa `LINK_ENVIADO`, Assiny, datas do funil e motivo de ganho. Gerador e typecheck ok. Mesclado pelo Raphael em 17/12 (PR 7). **Sem apply em nenhuma instância.**
 - Tarefa 3: `docs/dose-comercial/06-runbook-implantacao.md` (nada executado na VPS; sem instância de teste nesta sessão).
 - Tarefa 4: `docs/dose-comercial/07-integracao-n8n.md` (nenhum fluxo criado).
 
-## Próxima tarefa: Fase 2 (teste local) depois do merge do PR 6
-A Fase 1 abaixo já foi feita no PR 6; fica como registro.
+## Próxima tarefa: Fase 2 (teste local)
+A Fase 1 abaixo já foi feita (modelo 0.2.0, PR 7); fica como registro.
 
 ### (Feito) Fase 1, parte técnica
 Objetivo: deixar o modelo pronto para carga idempotente. É **código**, então vai em branch e PR.

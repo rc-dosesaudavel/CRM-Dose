@@ -11,9 +11,8 @@ Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto �
 - [ ] Escolher entre o blueprint do doc 10 e o ajustado do doc 11 §5 (estágios e fluxos do funil real) — Raphael
 - [ ] Resolver os 6 conflitos listados no doc 11 §8 (promessa de quilos, gravidez, número em dois Chatwoots, infra canônica, nomes de leads nas docs, qual Supabase) — Raphael
 
-- [x] Fase 1 do doc 12 (parte técnica e conciliação com a operação de 15/12) — modelo 0.2.0 no PR 6, gerado e com typecheck ok, 17/12
-- [ ] Aprovar e fazer merge do PR 6 (modelo 0.2.0) — Raphael
-- [ ] D1: oportunidade perdida no GHL sem motivo → `NAO_REGISTRADO` (proposto no PR 6) ou `SEM_RESPOSTA` — Raphael
+- [x] Fase 1 do doc 12 (parte técnica e conciliação com a operação de 15/12) — modelo 0.2.0 no PR 7, gerado e com typecheck ok, 17/12
+- [ ] D1: oportunidade perdida no GHL sem motivo → `NAO_REGISTRADO` (já no modelo 0.2.0; trocar se preferir) ou `SEM_RESPOSTA` — Raphael
 - [ ] Confirmar o valor do upsell (R$ 97 no suporte × R$ 99 no desenho) — Pedro
 - [ ] Tirar dos fluxos n8n a chave fixa e as listas com nome e sintoma de leads no código (ex.: retomada da 1ª oferta) — Raphael
 - [x] Versionar `docs/dose-comercial/` e `dose-apps/` — feito em 17/12 (merge `02395847`)

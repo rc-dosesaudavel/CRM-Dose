@@ -11,7 +11,7 @@ Base: `packages/twenty-docker/` (Docker Compose oficial), [docs-dose/09](../../d
 | Provedor e tamanho da VPS | A definir | Vitor |
 | Subdomínio do CRM (ex.: `crm.<domínio da Dose>`) | A definir | Raphael e Vitor |
 | Versão da imagem (`TAG`) | O repo é 2.74.0, mas a imagem mais nova publicada em 17/12 era `v2.73.0`. Usar `v2.73.0` até sair a 2.74; o app exige `>=2.73.0` | Raphael |
-| Modelo do CRM | 0.2.0 no PR 6, aguardando aprovação | Raphael |
+| Modelo do CRM | 0.2.0 na `main` (PR 7, mesclado em 17/12) | Raphael |
 | Front na Cloudflare | Opcional: a imagem do server já serve o front. Se usar a Cloudflare, `REACT_APP_SERVER_BASE_URL` aponta para o `SERVER_URL` abaixo | Raphael |
 
 ## 1. Máquina

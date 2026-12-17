@@ -3,7 +3,7 @@
 17/12/2026 · Tarefa 1 do [roteiro](05-prompt-claude-dose.md) · levantamento só de leitura
 Projeto Dose Saudável, sem vínculo com a ROI Ventures.
 
-> Atualização de 17/12: a operação de 15/12 (zip do Comercial) foi conferida em [08-sincronizacao-17-12.md](08-sincronizacao-17-12.md). Produtos, cenários e etapas do funil real entraram no modelo 0.2.0 (PR 6); os fluxos estão especificados em [07-integracao-n8n.md](07-integracao-n8n.md).
+> Atualização de 17/12: a operação de 15/12 (zip do Comercial) foi conferida em [08-sincronizacao-17-12.md](08-sincronizacao-17-12.md). Produtos, cenários e etapas do funil real entraram no modelo 0.2.0 (PR 7); os fluxos estão especificados em [07-integracao-n8n.md](07-integracao-n8n.md).
 
 Para cada campo do [dicionário](02-dicionario-crm.md) (modelo 0.1.0, 74 campos), de onde o dado vem **hoje**. Só contagens e nomes de tabela, fluxo e coluna; nenhum dado pessoal e nenhuma resposta de quiz ou anamnese.
 

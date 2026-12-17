@@ -211,7 +211,7 @@ A instância de testes e a da VPS devem ser separadas de qualquer outro projeto.
 
 ## 9. Pendências que mudam o modelo
 
-- ~~Nomes e preços dos produtos~~ e ~~combo da recuperação~~: fechados no modelo 0.2.0 com a operação de 15/12 (PR 6). Falta o Pedro confirmar o valor do upsell (R$ 97 ou R$ 99).
+- ~~Nomes e preços dos produtos~~ e ~~combo da recuperação~~: fechados no modelo 0.2.0 com a operação de 15/12 (PR 7). Falta o Pedro confirmar o valor do upsell (R$ 97 ou R$ 99).
 - ~~ManyChat × Chatwoot~~: o Comercial está no Chatwoot desde 15/12.
 - Oportunidade perdida no GHL sem motivo: `NAO_REGISTRADO` (proposto) ou `SEM_RESPOSTA`.
 - Faixas etárias e categorias de "objetivo declarado" (dependem do inventário do quiz).
