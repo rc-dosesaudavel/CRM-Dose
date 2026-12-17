@@ -12,6 +12,7 @@ export const PERSON_CTL_ORIGEM_ESCRITA_OPTIONS = [
   { id: 'f306e819-67f2-4ddb-aae2-96dd5d255278', value: 'N8N_LOTE', label: "n8n (lote)", position: 1, color: 'sky' as const },
   { id: '539722ab-82ba-43e6-b75f-d9ef19362c40', value: 'AGENTE_IA', label: "Agente de IA", position: 2, color: 'purple' as const },
   { id: '6211866a-bca3-4806-99af-2c4d4a46c7bd', value: 'MANUAL', label: "Manual", position: 3, color: 'gray' as const },
+  { id: '25d1b063-c2c8-42ed-9b3d-e9a45564b6c1', value: 'MIGRACAO_GHL', label: "Migração do GHL", position: 4, color: 'orange' as const },
 ];
 
 export default defineField({

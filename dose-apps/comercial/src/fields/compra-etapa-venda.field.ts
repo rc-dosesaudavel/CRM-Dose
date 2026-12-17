@@ -14,6 +14,7 @@ export const COMPRA_ETAPA_VENDA_OPTIONS = [
   { id: '294529db-46d0-4fea-9f46-2c1e2b5802fa', value: 'RECUPERACAO', label: "Recuperação", position: 3, color: 'orange' as const },
   { id: '3b5510a7-1792-441d-a98f-e3e8f3590ef3', value: 'COMERCIAL', label: "Comercial", position: 4, color: 'red' as const },
   { id: '01b54c72-3d97-4813-8a0b-2dc7aecc724c', value: 'METEORICO', label: "Meteórico", position: 5, color: 'amber' as const },
+  { id: '531647cb-b2aa-4d1e-b23b-abfdc41d7939', value: 'SUPORTE', label: "Suporte", position: 6, color: 'sky' as const },
 ];
 
 export default defineField({

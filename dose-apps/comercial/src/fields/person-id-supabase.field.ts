@@ -16,4 +16,5 @@ export default defineField({
   description: "UUID da pessoa no Supabase da monetização; elo com o registro completo · Tempo: primeiro. Escreve: sb.",
   icon: "IconDatabase",
   isNullable: true,
+  isUnique: true,
 });
