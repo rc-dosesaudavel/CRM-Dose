@@ -12,8 +12,9 @@ caminho oficial do Twenty, Docker Compose com quatro serviços: `server`, `worke
 
 ## 1. Onde o CRM vai rodar
 
-**Ainda não decidido.** As opções e o que muda em cada uma estão na seção 6. Este guia
-assume a recomendada: um servidor Linux (VPS) com Docker Compose e um proxy HTTPS na frente.
+**Decidido em 17/12/2026: servidor próprio (VPS)** com Docker Compose e um proxy HTTPS
+na frente. Ainda faltam escolher o provedor do VPS e o subdomínio do CRM. As outras
+opções avaliadas estão na seção 6.
 
 ## 2. Arquivos `.env.example` do repositório e quais importam
 
