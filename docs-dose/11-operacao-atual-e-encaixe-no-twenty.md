@@ -1,6 +1,7 @@
 # 11 — Operação atual da DOSE (15/12/2026) e onde o Twenty se encaixa
 
 > **Análise**, não decisão. Fontes: `DOCUMENTACAO-COMERCIAL-15-12att.md` e `DOCUMENTACAO-SUPORTE-15-12att.md`, retratos de 15/12/2026 mantidos pelo Raphael **fora deste repositório**. Elas têm telefones e nomes de leads, por isso não foram copiadas para cá. Quem não tiver acesso a esses arquivos deve pedi-los ao Raphael.
+> **Atenção:** os nomes de campos e etapas propostos aqui são anteriores ao modelo oficial (`dose-apps/comercial`, decisões de 17/12). Onde divergirem, vale o modelo. O plano de execução está no [doc 12](12-plano-migracao-ghl-e-integracao.md).
 > Este doc resume só o que importa para o desenho do CRM e ajusta o [blueprint](10-blueprint-crm-dose.md) ao funil real.
 
 ## 1. A operação em uma tela
@@ -72,7 +73,7 @@ Pipelines (views Kanban de Opportunity): "Comercial — todos", e uma por `sales
 ### Person
 | Campo | Observação |
 |---|---|
-| `whatsappE164` | TEXT **Unique**, normalizado (+55…). É a chave de upsert, porque hoje o telefone é o que liga Chatwoot, venda e Cademi |
+| `phones` (padrão) | Normalizado (+55…). **Corrigido em 17/12:** a decisão registrada é "e-mail é a chave, telefone casa duplicados" (`docs/dose-comercial/04-decisoes.md`); o `emails` da Person já é único no Twenty. O telefone serve de busca, não de chave |
 | `externalIdGhl`, `chatwootContactId` | TEXT Unique, para o período de convivência |
 | `lifecycleStage` | `LEAD`, `CONECTADA`, `CLIENTE`, `CLIENTE_90D`, `EX_CLIENTE`, `DESCARTADA` |
 | `botPaused` | BOOLEAN |

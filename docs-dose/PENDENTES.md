@@ -11,6 +11,10 @@ Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto �
 - [ ] Escolher entre o blueprint do doc 10 e o ajustado do doc 11 §5 (estágios e fluxos do funil real) — Raphael
 - [ ] Resolver os 6 conflitos listados no doc 11 §8 (promessa de quilos, gravidez, número em dois Chatwoots, infra canônica, nomes de leads nas docs, qual Supabase) — Raphael
 
+- [ ] Fase 1 do doc 12: campos únicos, `idGhl`/`idGhlOportunidade`, `MIGRACAO_GHL`, motivo de perda migrado e conciliação do modelo com a operação de 15/12 — Raphael decide, agente executa
+- [ ] Versionar `docs/dose-comercial/` e `dose-apps/` (estão no disco, fora do git) — Raphael
+- [ ] VPS e domínio do Twenty — Vitor
+
 ## Estudo ainda não feito
 - [ ] Analisar o app `packages/twenty-apps/public/whatsapp` (canal de inbox) — relevante para a régua via WhatsApp
 - [ ] Validar o payload real de webhook com uma chamada de teste (a doc oficial diverge do código; veja [05](05-webhooks.md))
