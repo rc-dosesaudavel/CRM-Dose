@@ -34,7 +34,7 @@ Você vai preparar o CRM Comercial da Dose Saudável. O CRM é o Twenty (open so
 
 ## Tarefa 1 — Identificar (só leitura)
 
-Monte `docs/dose-comercial/06-mapa-de-fontes.md`: para **cada campo do dicionário**, diga de onde o dado vem hoje. Aproveite o que já está em `docs-dose/11` e `docs-dose/12` (etiquetas do GHL → campos, funil real, conflitos): cite, não refaça.
+Monte `docs/dose-comercial/05-mapa-de-fontes.md` (já criado em 17/12; revise e complete): para **cada campo do dicionário**, diga de onde o dado vem hoje. Aproveite o que já está em `docs-dose/11` e `docs-dose/12` (etiquetas do GHL → campos, funil real, conflitos): cite, não refaça.
 
 | Campo do CRM | Fonte (sistema) | Tabela/coluna, webhook ou fluxo n8n | Existe hoje? (sim / parcial / não) | Observação |
 
@@ -64,7 +64,7 @@ Com o mapa pronto, proponha as mudanças no modelo seguindo `03-rotina-de-atuali
 
 ## Tarefa 3 — Preparar a configuração (sem executar na VPS)
 
-Escreva `docs/dose-comercial/07-runbook-implantacao.md` com o passo a passo que eu e o Vitor vamos executar. Parta de `docs-dose/09-self-host-e-operacao.md`:
+Escreva `docs/dose-comercial/06-runbook-implantacao.md` com o passo a passo que eu e o Vitor vamos executar. Parta de `docs-dose/09-self-host-e-operacao.md`:
 
 1. Twenty na VPS da Dose com o Docker Compose de `packages/twenty-docker`: requisitos da máquina, variáveis de ambiente (só os nomes, nunca valores), domínio, HTTPS, backup diário do Postgres e como atualizar a versão.
 2. Workspace da Dose, convite do Thiago e do Giovanni, papel de cada um (vendedor não apaga registro nem edita campos que vêm do Supabase).
@@ -75,7 +75,7 @@ Se você tiver uma instância de teste do Twenty disponível, rode `twenty app p
 
 ## Tarefa 4 — Especificar a integração
 
-Escreva `docs/dose-comercial/08-integracao-n8n.md` com os fluxos do n8n, seguindo o contrato da seção 7 do documento-mestre e o plano do `docs-dose/12`. Atenção ao `docs-dose/05`: o webhook de saída do Twenty não tem retentativa, então o fluxo precisa de reconciliação.
+Escreva `docs/dose-comercial/07-integracao-n8n.md` com os fluxos do n8n, seguindo o contrato da seção 7 do documento-mestre e o plano do `docs-dose/12`. Atenção ao `docs-dose/05`: o webhook de saída do Twenty não tem retentativa, então o fluxo precisa de reconciliação.
 
 1. **Supabase → CRM (tempo real):** pessoa (upsert por e-mail, depois telefone), Evento da jornada e Compra, com idempotência por fonte + ID externo.
 2. **Supabase → CRM (lote diário):** score, faixa e `engResumoJornada`, só de quem mudou.
