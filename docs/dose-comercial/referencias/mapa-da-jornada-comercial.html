@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa da jornada comercial Dose</title>
+<meta name="claude:search" content="Mapa mental em formato de fluxo da jornada do lead da Dose Saudável, do anúncio ao time comercial. Agrupa as etapas por categoria (aquisição, upsell, webinário, comercial, agentes de IA, dados e CRM) e mostra cada situação de saída e para onde o lead vai. Tem blocos que abrem e fecham, cores por categoria, roteamento por leadscore A a E e uma linha do tempo das sprints.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#eef3f0);--mute:light-dark(#5b6168,#9fb0a7);--line:light-dark(#e3e6e9,#1f3329);--card:light-dark(#fff,#0c1c14);--g:#00a862;--mist:light-dark(#eafaf2,#0f2a1d);
+--aq:#2f6fdb;--up:#8a4fd6;--web:#d98a00;--com:#00a862;--ia:#e0457b;--dad:#0f8aa0;--pos:#6b7280}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--g);color:#04140c;padding:40px 0 28px}
+.hero h1{font-size:clamp(30px,5vw,50px);max-width:900px}
+.hero p{max-width:760px;margin:12px 0 0;font-size:17px}
+.nav{display:flex;gap:8px;margin-top:22px;padding-bottom:4px}
+.nav a{flex:none;background:#04140c;color:#eafaf2;text-decoration:none;border-radius:99px;padding:10px 16px;font-size:14px;font-weight:600;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.nav a i{width:10px;height:10px;border-radius:50%;display:inline-block}
+</style>
+<header class="hero"><div class="w">
+<h1>O lead percorre 5 etapas até o Comercial, e cada saída tem um dono</h1>
+<p>Projeto Dose Saudável (fora da ROI Ventures). Prioridade atual: agente de Suporte/CS e dados da jornada. Toque em cada bloco para abrir ou fechar.</p>
+<nav class="nav scroll">
+<a href="#jornada"><i style="background:var(--aq)"></i>Jornada</a>
+<a href="#situacoes"><i style="background:var(--com)"></i>Situações</a>
+<a href="#roteamento"><i style="background:var(--com)"></i>Roteamento</a>
+<a href="#agentes"><i style="background:var(--ia)"></i>Agentes de IA</a>
+<a href="#dados"><i style="background:var(--dad)"></i>Dados e CRM</a>
+<a href="#sprints"><i style="background:var(--pos)"></i>Sprints</a>
+</nav>
+</div></header>
+
+<style>
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+section>.w>h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 20px;max-width:760px}
+details.grp{border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 0;overflow:hidden}
+details.grp>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:14px 18px;min-height:52px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:19px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--mute)}
+details.grp[open]>summary::after{content:"–"}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.tag{font:600 12px Inter,sans-serif;padding:3px 9px;border-radius:99px;color:#fff}
+.body{padding:4px 18px 18px}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.step{background:var(--mist);border-radius:10px;padding:10px 12px;flex:1 1 150px;max-width:260px}
+.step b{display:block;font-size:15px}.step span{font-size:13px;color:var(--mute)}
+.arr{align-self:center;color:var(--mute);font-size:20px;flex:none}
+.down{text-align:center;color:var(--mute);font-size:22px;line-height:1;margin:6px 0}
+.outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin-top:14px}
+.out{border:1px solid var(--line);border-left:5px solid var(--c,var(--mute));border-radius:10px;padding:10px 12px;font-size:14px}
+.out b{display:block}.out em{font-style:normal;font-weight:600;color:var(--c)}
+.note{font-size:13px;color:var(--mute);margin:12px 0 0}
+</style>
+<section id="jornada"><div class="w">
+<h2>Jornada do lead</h2>
+<p class="lead">Cada bloco é uma categoria. Dentro dele, a sequência de passos e, embaixo, as situações de saída com o destino do lead.</p>
+
+<details class="grp" open style="border-top:5px solid var(--aq)"><summary><span class="tag" style="background:var(--aq)">Aquisição</span>Anúncio, quiz e compra do front</summary><div class="body">
+<div class="chain">
+<div class="step"><b>Anúncio</b><span>tráfego pago e orgânico</span></div><div class="arr">→</div>
+<div class="step"><b>Quiz (Inlead)</b><span>respostas pré-compra entram no score</span></div><div class="arr">→</div>
+<div class="step"><b>Checkout Hotmart</b><span>front R$ 37: curso, ebook, app</span></div>
+</div>
+<div class="outs">
+<div class="out" style="--c:var(--com)"><b>Comprou</b><em>→ Upsell e anamnese</em></div>
+<div class="out" style="--c:var(--web)"><b>Abandonou o carrinho ou PIX não pago</b><em>→ Recuperação (webinário de carrinho abandonado, combo R$ 197 ou 297)</em></div>
+<div class="out" style="--c:var(--ia)"><b>Só respondeu o quiz</b><em>→ Recebe score para o SDR abordar depois</em></div>
+</div>
+</div></details>
+<div class="down">↓</div>
+
+<details class="grp" open style="border-top:5px solid var(--up)"><summary><span class="tag" style="background:var(--up)">Onboarding e upsell</span>Anamnese, acesso e produto físico</summary><div class="body">
+<div class="chain">
+<div class="step"><b>WhatsApp de boas-vindas</b><span>pede a ficha de anamnese</span></div><div class="arr">→</div>
+<div class="step"><b>Anamnese preenchida</b><span>ficha de onboarding, base do score</span></div><div class="arr">→</div>
+<div class="step"><b>Magic link da Cademi</b><span>acesso enviado no WhatsApp</span></div><div class="arr">→</div>
+<div class="step"><b>Vídeo + checkout do upsell</b><span>R$ 99 e encapsulados</span></div>
+</div>
+<div class="outs">
+<div class="out" style="--c:var(--com)"><b>Comprou o upsell</b><em>→ Registrar produtos e jornada</em></div>
+<div class="out" style="--c:var(--web)"><b>Não comprou (webinários pausados)</b><em>→ Vai direto para o Comercial</em></div>
+<div class="out" style="--c:var(--web)"><b>Não comprou (webinários ativos)</b><em>→ Convite para o webinário diário</em></div>
+<div class="out" style="--c:var(--ia)"><b>Não preencheu a anamnese</b><em>→ Suporte/CS leva a preencher para liberar o acesso</em></div>
+</div>
+</div></details>
+<div class="down">↓</div>
+
+<details class="grp" open style="border-top:5px solid var(--web)"><summary><span class="tag" style="background:var(--web)">Webinário</span>Diário gravado e live semanal (pausados)</summary><div class="body">
+<div class="chain">
+<div class="step"><b>Convite</b><span>time de Webinário</span></div><div class="arr">→</div>
+<div class="step"><b>Aula</b><span>Thermo Dose ou Dose Vida</span></div><div class="arr">→</div>
+<div class="step"><b>Pitch</b><span>R$ 697 a R$ 997 / 12 meses</span></div><div class="arr">→</div>
+<div class="step"><b>Checkout</b><span>fim do dia às 00h</span></div>
+</div>
+<div class="outs">
+<div class="out" style="--c:var(--com)"><b>Comprou</b><em>→ Cliente, sai do Comercial</em></div>
+<div class="out" style="--c:var(--mute)"><b>Não entrou hoje</b><em>→ Mais 1 dia de convite do Webinário</em></div>
+<div class="out" style="--c:var(--web)"><b>Saiu antes do pitch</b><em>→ Comercial à 00h</em></div>
+<div class="out" style="--c:var(--web)"><b>Viu o pitch e não clicou</b><em>→ Comercial à 00h</em></div>
+<div class="out" style="--c:var(--web)"><b>Clicou no checkout e não comprou</b><em>→ Comercial à 00h</em></div>
+<div class="out" style="--c:var(--web)"><b>2 dias sem comparecer</b><em>→ Comercial</em></div>
+</div>
+</div></details>
+<div class="down">↓</div>
+
+<details class="grp" open style="border-top:5px solid var(--com)"><summary><span class="tag" style="background:var(--com)">Comercial</span>SDR no D+1, Giovanni e Thiago</summary><div class="body">
+<div class="chain">
+<div class="step"><b>Agente SDR D+1</b><span>template por situação</span></div><div class="arr">→</div>
+<div class="step"><b>Qualifica</b><span>dor, objeção, perfil, motivo</span></div><div class="arr">→</div>
+<div class="step"><b>Direciona</b><span>3 saídas</span></div>
+</div>
+<div class="outs">
+<div class="out" style="--c:var(--com)"><b>Problema de pagamento</b><em>→ Link do checkout direto</em></div>
+<div class="out" style="--c:var(--com)"><b>Objetiva, digita pouco</b><em>→ Giovanni no WhatsApp</em></div>
+<div class="out" style="--c:var(--com)"><b>Conversa muito, manda áudio, lead quente</b><em>→ Thiago na ligação</em></div>
+<div class="out" style="--c:var(--mute)"><b>48h sem interação</b><em>→ Meteórico</em></div>
+</div>
+<p class="note">A oferta do D+1 segue o valor visto no webinário da véspera. Viu R$ 697, não abre com R$ 997, e o contrário também vale.</p>
+</div></details>
+<div class="down">↓</div>
+
+<details class="grp" style="border-top:5px solid var(--pos)"><summary><span class="tag" style="background:var(--pos)">Meteórico</span>Quem não comprou nada</summary><div class="body">
+<div class="outs">
+<div class="out" style="--c:var(--pos)"><b>Fim de semana</b><em>Oferta para quem não comprou na semana</em></div>
+<div class="out" style="--c:var(--pos)"><b>Fim de mês</b><em>Oferta para quem não comprou no mês</em></div>
+</div>
+</div></details>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}
+.sc{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.sc h3{font-size:17px;margin-bottom:6px}
+.sc code{font-size:12px;background:var(--mist);padding:2px 6px;border-radius:6px}
+.sc p{margin:8px 0 0;font-size:14px}.sc q{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+</style>
+<section id="situacoes"><div class="w">
+<h2>6 situações de entrada no Comercial</h2>
+<p class="lead">Cada situação tem um campo de origem e um template próprio para a primeira mensagem do SDR.</p>
+<div class="grid">
+<div class="sc"><h3>Saiu antes do pitch</h3><code>web_saiu_antes_pitch</code><p>Entender por que saiu e se ficou dúvida.</p><q>Vi que você entrou na aula de ontem mas não ficou até o final. Ficou alguma dúvida?</q></div>
+<div class="sc"><h3>Viu o pitch e não clicou</h3><code>web_viu_pitch_sem_clique</code><p>Entender o desinteresse ou a dúvida.</p><q>O que achou da proposta da Marina ontem?</q></div>
+<div class="sc"><h3>Clicou no checkout e não comprou</h3><code>web_checkout_abandonado</code><p>Achar o motivo: pagamento, preço ou dúvida.</p><q>Vi que ontem você teve interesse na oferta. O que aconteceu?</q></div>
+<div class="sc"><h3>2 dias sem comparecer</h3><code>web_nao_compareceu_2d</code><p>Entender por que não foi e se acompanha o conteúdo.</p><q>Te convidamos para as aulas e você não conseguiu ir. Está acompanhando?</q></div>
+<div class="sc"><h3>Saiu do upsell sem comprar</h3><code>upsell_nao_comprou</code><p>Qualificar a partir da anamnese.</p><q>Template a definir</q></div>
+<div class="sc"><h3>Viu aula ou ebook de produto</h3><code>receptivo_conteudo_produto</code><p>Comercial receptivo: aproveitar o interesse.</p><q>Template a definir</q></div>
+</div>
+</div></section>
+
+<style>
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;align-items:start}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:10px;font-size:14px}
+.bar b{font:700 20px "Space Grotesk",sans-serif}
+.bar div{background:var(--mist);border-radius:8px;overflow:hidden}
+.bar span{display:block;background:var(--g);color:#04140c;padding:7px 10px;font-weight:600;white-space:nowrap}
+.tree{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.tree .root{background:var(--g);color:#04140c;border-radius:10px;padding:10px 14px;font-weight:700;text-align:center}
+.tree ul{list-style:none;margin:12px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.tree li{position:relative;padding:8px 0 8px 14px;font-size:14px}
+.tree li::before{content:"";position:absolute;left:-18px;top:20px;width:28px;border-top:2px solid var(--line)}
+.tree li b{display:block;font-size:15px}
+</style>
+<section id="roteamento"><div class="w">
+<h2>Roteamento pelo leadscore</h2>
+<p class="lead">O score soma fit (quiz e anamnese: dinheiro primeiro, depois necessidade e urgência) e engajamento. A faixa decide quem trabalha o lead.</p>
+<div class="route">
+<div class="bars">
+<div class="bar"><b>A</b><div><span style="width:100%">80–100 · Thiago, ligação</span></div></div>
+<div class="bar"><b>B</b><div><span style="width:79%">65–79 · Thiago ou Giovanni</span></div></div>
+<div class="bar"><b>C</b><div><span style="width:64%">45–64 · Giovanni</span></div></div>
+<div class="bar"><b>D</b><div><span style="width:44%">25–44 · só SDR</span></div></div>
+<div class="bar"><b>E</b><div><span style="width:24%;min-width:fit-content">0–24 · SDR ou nada</span></div></div>
+<p class="note">Faixas da proposta de setembro; pesos a validar com a Marina.</p>
+</div>
+<div class="tree">
+<div class="root">Agente SDR</div>
+<ul>
+<li><b>Checkout direto</b>"Não consegui pagar", "esqueci de pagar"</li>
+<li><b>Giovanni · WhatsApp</b>Respostas curtas e objetivas, faixa C</li>
+<li><b>Thiago · ligação</b>Muita interação, áudios, viu o pitch inteiro, faixa A</li>
+<li><b>Humano na hora</b>Dúvida de produto sem resposta na base</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.ag{border-radius:14px;padding:18px;border:1px solid var(--line);background:var(--card)}
+.ag.p{border:2px solid var(--ia)}
+.ag h3{font-size:21px}.ag small{color:var(--ia);font-weight:600}
+.ag ul{margin:10px 0 0;padding-left:18px;font-size:14px}.ag li{margin:4px 0}
+.rag{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;align-items:center}
+.rag div{background:var(--mist);border-radius:10px;padding:8px 12px;font-size:14px;flex:1 1 160px}
+</style>
+<section id="agentes"><div class="w">
+<h2>Agentes de IA</h2>
+<p class="lead">Dois números separados, a mesma base de conhecimento. O Suporte vem primeiro, a pedido da Marina.</p>
+<div class="two">
+<div class="ag p"><small>Prioridade nº 1</small><h3>Suporte/CS</h3>
+<ul>
+<li>Número que envia os acessos; nunca faz disparo</li>
+<li>Canais: WhatsApp, depois área de membros e sites</li>
+<li>Ordem: resolver → confirmar o acesso → convidar para a jornada</li>
+<li>Gatilhos: anamnese preenchida envia o magic link; link sem acesso em 1h, 3h, 5h ou 12h gera contato</li>
+<li>Tema arriscado ou sem base vai para humano</li>
+</ul></div>
+<div class="ag"><small>Depois do Suporte</small><h3>SDR</h3>
+<ul>
+<li>Números de disparo com contingência</li>
+<li>Disparo D+1 com template por situação</li>
+<li>Usa quiz e anamnese de cada aluna para personalizar</li>
+<li>Mapeia dor, objeção, perfil, ganho e perda</li>
+<li>Pitch só quando a aluna pede o link</li>
+</ul></div>
+</div>
+<div class="rag">
+<div><b>1.</b> Dúvida nova vai para a base</div><div class="arr">→</div>
+<div><b>2.</b> Página diária para a Marina</div><div class="arr">→</div>
+<div><b>3.</b> Marina responde (texto ou áudio, ~1h/dia)</div><div class="arr">→</div>
+<div><b>4.</b> Agente passa a usar a resposta</div>
+</div>
+</div></section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.chip{border:1px solid var(--dad);color:var(--ink);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+.int{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.int div{border-left:5px solid var(--dad);background:var(--card);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.int b{display:block;font-size:15px}
+</style>
+<section id="dados"><div class="w">
+<h2>Dados e CRM</h2>
+<p class="lead">Um registro por aluna, com o e-mail como chave e o telefone para casar duplicados. Respostas de saúde ficam no banco restrito; o CRM vê só marcadores.</p>
+<h3 style="font-size:18px">Campos de múltipla escolha</h3>
+<div class="chips">
+<span class="chip">Jornada e ações</span><span class="chip">Eventos</span><span class="chip">Disparos</span><span class="chip">Engajamento</span><span class="chip">Atualizações</span><span class="chip">Compras</span>
+</div>
+<h3 style="font-size:18px;margin-bottom:10px">CRM Twenty e integrações</h3>
+<div class="int">
+<div><b>Supabase</b>Eventos, score e Tier</div>
+<div><b>Hotmart</b>Compras, abandonos, PIX</div>
+<div><b>Inlead</b>Respostas do quiz</div>
+<div><b>Cademi</b>Acesso e aulas (confirmar API)</div>
+<div><b>ManyChat ou Chatwoot</b>WhatsApp, a centralizar</div>
+<div><b>AtoZ (Jonas)</b>Dados da Aquisição, só leitura</div>
+</div>
+<p class="note">Pipeline: Oportunidade recebida → Primeiro contato → Conversa ativa → Proposta enviada → Ganho ou Perdido (motivo obrigatório).</p>
+</div></section>
+
+<style>
+.tl{display:grid;gap:8px}
+.tr{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;font-size:14px}
+.tr .trk{position:relative;height:30px;background:var(--mist);border-radius:8px}
+.tr .trk span{position:absolute;top:0;bottom:0;background:var(--g);border-radius:8px;color:#04140c;font-size:12px;font-weight:600;padding:0 8px;display:flex;align-items:center;white-space:nowrap;overflow:hidden}
+.ax{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;font-size:12px;color:var(--mute)}
+.ax div:last-child{display:flex;justify-content:space-between}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin-top:24px}
+.who div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}.who b{display:block}
+@media(max-width:600px){.tr,.ax{grid-template-columns:1fr}.ax div:first-child{display:none}}
+</style>
+<section id="sprints" style="border:0"><div class="w">
+<h2>Sprints de 18/12 a fevereiro</h2>
+<p class="lead">O fim de ano vira janela de organização. Datas propostas para levar ao Pedro.</p>
+<div class="tl" id="tl"></div>
+<div class="who">
+<div><b>Raphael</b>Head de Infra Comercial</div>
+<div><b>Marina</b>Voz da marca, revisão do RAG</div>
+<div><b>Pedro</b>Aprova plano e preços</div>
+<div><b>Vitor</b>Infra geral e bancos</div>
+<div><b>Jonas</b>Aquisição e AtoZ</div>
+<div><b>Giovanni</b>WhatsApp e suporte</div>
+<div><b>Thiago</b>Ligações</div>
+</div>
+</div></section>
+
+<script>
+{
+const s=[["0 · Alinhamento e acessos","2026-12-18","2026-12-23"],["1 · Agente de Suporte/CS","2026-12-26","2027-01-09"],["2 · Dados da jornada","2026-12-26","2027-01-16"],["3 · Leadscore e CRM","2027-01-05","2027-01-23"],["4 · Agente SDR","2027-01-19","2027-02-06"],["5 · Inteligência contínua","2027-02-02","2027-02-20"]];
+const d=x=>Date.parse(x+"T12:00:00"),a=d("2026-12-18"),b=d("2027-02-20"),p=x=>(x-a)/(b-a)*100;
+const f=x=>x.slice(8,10)+"/"+x.slice(5,7);
+const tl=document.getElementById("tl");
+tl.innerHTML=s.map(r=>`<div class="tr"><div>${r[0]}</div><div class="trk"><span style="left:${p(d(r[1]))}%;width:${Math.max(p(d(r[2]))-p(d(r[1])),9)}%">${f(r[1])}–${f(r[2])}</span></div></div>`).join("")+`<div class="ax"><div></div><div><span>18/12</span><span>01/01</span><span>15/01</span><span>01/02</span><span>20/02</span></div></div>`;
+}
+</script>
+</body>
+</html>
