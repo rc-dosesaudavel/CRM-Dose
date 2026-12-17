@@ -37,8 +37,8 @@ Cole isto na sessão nova, aberta em `~/GitHub/DOSE/CRM-Dose`:
 | O quê | Onde | Situação no git |
 |---|---|---|
 | Estudo do Twenty (docs 01–10), operação atual (11), plano de migração (12), pendências e esta passagem | `CRM-Dose/docs-dose/` | Commitado na `main` |
-| **Modelo oficial do CRM**: documento-mestre, dicionário, rotina de atualização, decisões | `CRM-Dose/docs/dose-comercial/` | **Fora do git** (criado em 17/12 em outra conversa) |
-| **App do modelo**: `modelo/modelo-crm.json` (única fonte), `scripts/gerar-modelo.mjs`, `src/` gerado | `CRM-Dose/dose-apps/comercial/` | **Fora do git**; `node_modules` não instalado |
+| **Modelo oficial do CRM**: documento-mestre, dicionário, rotina de atualização, decisões | `CRM-Dose/docs/dose-comercial/` | Commitado (merge `02395847`, 17/12) |
+| **App do modelo**: `modelo/modelo-crm.json` (única fonte), `scripts/gerar-modelo.mjs`, `src/` gerado | `CRM-Dose/dose-apps/comercial/` | Commitado (merge `02395847`); `node_modules` não instalado; **falta `.oxlintrc.json`**, que o script `lint` usa |
 | Doc do GHL (subconta, API, `ghl_field_map`, pipelines, ressalvas) | `~/GitHub/DOSE/ds-revenue-dash/docs/sistemas/ghl.md` | Outro repo (só leitura daqui) |
 | Decisões gerais da DOSE | `~/GitHub/DOSE/ds-revenue-dash/docs/decisoes.md` | Outro repo |
 | Docs da operação de 15/12 (comercial e suporte) | Com o Raphael, **fora dos repos** (têm dados pessoais) | — |
@@ -60,15 +60,16 @@ Conflito sem registro: perguntar ao Raphael.
   - o SDK aceita `isUnique` em campo TEXT (`packages/twenty-sdk/src/sdk/define/fields/__tests__/define-field.spec.ts`, linha 249) e recusa em RELATION e FILES;
   - o webhook do Twenty não reenvia e descarta o que passar de 60 por minuto (`call-webhook.job.ts`). A reconciliação diária é obrigatória;
   - limite da API: 100 requisições por minuto por workspace; `/rest/batch` com até 200 registros e `?upsert=true`.
-- Commits na `main`: `9345061a` (docs 01–10), `9b133276` (doc 11) e o commit desta passagem (doc 12). **Nenhum push.**
+- Commits na `main`: `9345061a` (docs 01–10), `9b133276` (doc 11) `09a80be7` (doc 12 e esta passagem) e o merge `02395847` (modelo 0.1.0 versionado sem alteração, branch `chore/modelo-crm-0.1.0`). **Nenhum push.**
 
 ## Próxima tarefa: Fase 1, parte técnica (pode começar sem decisão nova)
 Objetivo: deixar o modelo pronto para carga idempotente. É **código**, então vai em branch e PR.
 
-### Pré-passos (perguntar ao Raphael antes, porque mexe em pastas fora do git)
-1. Versionar `docs/dose-comercial/` e `dose-apps/` como estão hoje, num commit separado ("estado inicial do modelo 0.1.0"), para que o diff da Fase 1 fique limpo.
+### Pré-passos
+1. O modelo 0.1.0 já está versionado (merge `02395847`), então o diff da Fase 1 sai limpo.
 2. `git checkout -b feat/modelo-0.2-carga-idempotente`.
 3. `cd dose-apps/comercial && npm install`.
+4. Se for rodar `npm run lint`, criar antes um `.oxlintrc.json` mínimo, porque o arquivo não existe.
 
 ### Itens
 1. **O gerador repassa campo único.** Em `scripts/gerar-modelo.mjs`, no laço `for (const field of model.campos)` (perto da linha 165, onde monta `extra`), acrescentar:

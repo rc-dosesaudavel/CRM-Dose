@@ -12,7 +12,7 @@ Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto �
 - [ ] Resolver os 6 conflitos listados no doc 11 §8 (promessa de quilos, gravidez, número em dois Chatwoots, infra canônica, nomes de leads nas docs, qual Supabase) — Raphael
 
 - [ ] Fase 1 do doc 12: campos únicos, `idGhl`/`idGhlOportunidade`, `MIGRACAO_GHL`, motivo de perda migrado e conciliação do modelo com a operação de 15/12 — Raphael decide, agente executa
-- [ ] Versionar `docs/dose-comercial/` e `dose-apps/` (estão no disco, fora do git) — Raphael
+- [x] Versionar `docs/dose-comercial/` e `dose-apps/` — feito em 17/12 (merge `02395847`)
 - [ ] VPS e domínio do Twenty — Vitor
 
 ## Estudo ainda não feito

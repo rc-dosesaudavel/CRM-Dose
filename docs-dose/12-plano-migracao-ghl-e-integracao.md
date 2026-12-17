@@ -158,4 +158,4 @@ Limite do Twenty: 100 requisições por minuto por workspace, o que dá até cer
 1. **Conta Claude:** a extração e a carga mexem em dados reais e em tokens. Pela REGRA-AGENTES, isso roda na conta monetizacao@. Esta análise foi feita em outra conta, por exceção, só com leitura e docs.
 2. **VPS e domínio** do Twenty (Vitor).
 3. **Itens 5 e 6 da Fase 1** (motivo de perda migrado e conciliação do modelo com a operação de 15/12).
-4. **Versionar `docs/dose-comercial/` e `dose-apps/`:** existem no disco, mas ainda **não estão no git**.
+4. ~~Versionar `docs/dose-comercial/` e `dose-apps/`~~: feito em 17/12 (merge `02395847`).
