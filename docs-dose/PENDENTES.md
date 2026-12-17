@@ -8,6 +8,9 @@ Atualize esta lista ao terminar cada tarefa. Formato: `- [ ] item — contexto �
 - [ ] Aprovar o blueprint ([10-blueprint-crm-dose.md](10-blueprint-crm-dose.md)) e registrar em `ds-revenue-dash/docs/decisoes.md` — Raphael
 - [ ] Qual conta Claude mantém este repo? A REGRA-AGENTES exige monetizacao@dosesaudavel.com; a análise de 17/12/2026 foi feita em outra conta, por exceção autorizada — Raphael
 
+- [ ] Escolher entre o blueprint do doc 10 e o ajustado do doc 11 §5 (estágios e fluxos do funil real) — Raphael
+- [ ] Resolver os 6 conflitos listados no doc 11 §8 (promessa de quilos, gravidez, número em dois Chatwoots, infra canônica, nomes de leads nas docs, qual Supabase) — Raphael
+
 ## Estudo ainda não feito
 - [ ] Analisar o app `packages/twenty-apps/public/whatsapp` (canal de inbox) — relevante para a régua via WhatsApp
 - [ ] Validar o payload real de webhook com uma chamada de teste (a doc oficial diverge do código; veja [05](05-webhooks.md))

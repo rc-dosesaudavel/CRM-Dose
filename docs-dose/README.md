@@ -17,9 +17,10 @@ Documentação interna, em português, produzida a partir do **código e da docu
 | 08 | [08-workflows.md](08-workflows.md) | Gatilhos, ações, receitas comerciais, workflow nativo × n8n |
 | 09 | [09-self-host-e-operacao.md](09-self-host-e-operacao.md) | Docker, variáveis, backup, upgrade, dev local, importação e exportação, mapa dos pacotes |
 | 10 | [10-blueprint-crm-dose.md](10-blueprint-crm-dose.md) | **Proposta** de estrutura profissional (campos, pipelines, roles, automações) |
+| 11 | [11-operacao-atual-e-encaixe-no-twenty.md](11-operacao-atual-e-encaixe-no-twenty.md) | Operação real da DOSE em 15/12/2026, das 429 etiquetas para campos, **blueprint ajustado ao funil real**, riscos e conflitos |
 | — | [PENDENTES.md](PENDENTES.md) | Decisões abertas e próximos estudos |
 
-**Ordem de leitura sugerida:** 01 → 02 → 03 → 10. Leia 04 a 08 quando for integrar, e 09 quando for instalar.
+**Ordem de leitura sugerida:** 01 → 02 → 03 → 10 → 11. Leia 04 a 08 quando for integrar, e 09 quando for instalar.
 
 ## Protocolo para outra conta ou agente Claude continuar
 1. **Regras primeiro:** leia `../../REGRA-AGENTES.md` e `../../CLAUDE.md` (workspace DOSE) e `../CLAUDE.md` (regras de código do Twenty). Rode `/status`; a conta esperada é monetizacao@dosesaudavel.com.
@@ -39,3 +40,4 @@ Documentação interna, em português, produzida a partir do **código e da docu
 
 ## Histórico
 - **17/12/2026:** primeira versão. Análise completa do repositório (modelo de dados, API, webhooks, MCP, integrações, workflows, instalação própria). Feita em outra conta Claude, por exceção autorizada pelo Raphael; só leitura e docs locais.
+- **17/12/2026:** doc 11, a partir das docs de operação comercial e de suporte de 15/12 (mantidas fora do repo, porque têm dados pessoais).
