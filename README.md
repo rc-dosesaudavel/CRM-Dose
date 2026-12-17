@@ -29,7 +29,7 @@ A documentação própria da Dose Saudável fica em `docs-dose-saudavel/`, separ
 
 ### Atenção: arquivos que faltam na cópia
 
-Se o [PR 3](https://github.com/rc-dosesaudavel/CRM-Dose/pull/3) ainda não tiver entrado: a importação não trouxe os arquivos ocultos da raiz do Twenty (`.gitignore`, `.yarnrc.yml`, `.yarn/`, `.nvmrc`, `.github/`). Sem `.gitignore`, o `node_modules/` e os arquivos `.env` podem acabar sendo enviados ao repositório por engano, e o `yarn install` pode se comportar diferente do esperado. Enquanto esses arquivos não forem restaurados a partir da tag `v2.74.0` do Twenty, confira o `git status` antes de cada commit.
+Se o [PR 3](https://github.com/rc-dosesaudavel/CRM-Dose/pull/3) ainda não tiver entrado: a importação não trouxe os arquivos ocultos da raiz do Twenty (`.gitignore`, `.yarnrc.yml`, `.yarn/`, `.nvmrc`, `.github/`). Sem `.gitignore`, o `node_modules/` e os arquivos `.env` podem acabar sendo enviados ao repositório por engano, e o `yarn install` pode se comportar diferente do esperado. Enquanto isso, confira o `git status` antes de cada commit.
 
 ### Passo a passo
 
