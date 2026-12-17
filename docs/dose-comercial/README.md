@@ -9,6 +9,7 @@ Projeto Dose Saudável, sem vínculo com a ROI Ventures. Este repositório é o 
 | [03-rotina-de-atualizacao.md](03-rotina-de-atualizacao.md) | Como uma decisão nova entra no CRM |
 | [04-decisoes.md](04-decisoes.md) | Registro de decisões |
 | [05-prompt-claude-dose.md](05-prompt-claude-dose.md) | Prompt para o Claude da Dose identificar e configurar o CRM |
+| [05-mapa-de-fontes.md](05-mapa-de-fontes.md) | De onde vem cada campo hoje (Supabase, n8n, plataformas) e as lacunas |
 | [referencias/](referencias/) | Documentos de origem (Estrutura operacional, Plano de execução, especificações, roteiro da Marina) |
 
 O app com o modelo fica em [`dose-apps/comercial`](../../dose-apps/comercial).
