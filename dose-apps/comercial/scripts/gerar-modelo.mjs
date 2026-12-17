@@ -166,6 +166,7 @@ for (const field of model.campos) {
   if (field.tipo === 'BOOLEAN') extra.push('  defaultValue: false,');
   else extra.push('  isNullable: true,');
   if (field.padrao) extra.push(`  defaultValue: "'${field.padrao}'",`);
+  if (field.unico) extra.push('  isUnique: true,');
 
   writeSource(
     `fields/${fieldFile(field.objeto, field.name)}.ts`,
@@ -329,7 +330,7 @@ const lines = [
   `> Gerado de \`dose-apps/comercial/modelo/modelo-crm.json\` (versão ${model.versao}, ${model.atualizadoEm}). Não edite este arquivo: edite o modelo e rode \`node scripts/gerar-modelo.mjs\`.`,
   '',
   'Tempo do dado: **primeiro** grava só se vazio · **atual** sempre sobrescreve · **acumulado** soma sem remover.',
-  'Quem escreve: **sb** integração a partir do Supabase · **crm** pessoa no CRM · **sb→crm** criado pela integração e ajustável no CRM.',
+  'Quem escreve: **sb** integração a partir do Supabase · **crm** pessoa no CRM · **sb→crm** criado pela integração e ajustável no CRM · **n8n** integração direta de outra plataforma (Chatwoot, GHL).',
   '',
 ];
 for (const objectKey of [...new Set(model.campos.map((field) => field.objeto))]) {

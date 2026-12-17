@@ -16,4 +16,5 @@ export default defineField({
   description: "Trava de idempotência · Tempo: primeiro. Escreve: sb.",
   icon: "IconKey",
   isNullable: true,
+  isUnique: true,
 });

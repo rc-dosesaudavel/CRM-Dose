@@ -15,6 +15,9 @@ export const OPPORTUNITY_COM_MOTIVO_PERDA_OPTIONS = [
   { id: '45042c54-f614-4036-8af1-0381548fc8f8', value: 'ESCOLHEU_CONCORRENTE', label: "Escolheu concorrente", position: 4, color: 'purple' as const, description: "Dono: oferta" },
   { id: '46ac8a0b-28a8-4062-93e8-462834b00a39', value: 'SEM_RESPOSTA', label: "Sem resposta", position: 5, color: 'gray' as const, description: "Dono: cadência" },
   { id: '36e13a5d-4409-433c-94b6-2e5429cf173a', value: 'DADO_INVALIDO', label: "Dado inválido", position: 6, color: 'brown' as const, description: "Dono: formulário" },
+  { id: 'caa5d79c-eeea-403c-9751-df78d7ad4ddb', value: 'JA_E_CLIENTE', label: "Já é cliente", position: 7, color: 'green' as const, description: "Dono: trava de oferta" },
+  { id: '14185e8c-9018-4dbe-927a-58822ae2bd9c', value: 'SAUDE_SEM_OFERTA', label: "Condição de saúde sem oferta", position: 8, color: 'pink' as const, description: "Dono: regra de oferta; nunca registrar a condição" },
+  { id: 'f1f69321-68f3-4a40-b131-4cb4e96e6a26', value: 'NAO_REGISTRADO', label: "Não registrado (só migração)", position: 9, color: 'gray' as const, description: "Dono: migração do GHL; não usar no dia a dia" },
 ];
 
 export default defineField({
