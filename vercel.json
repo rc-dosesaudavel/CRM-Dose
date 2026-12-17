@@ -1,7 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "yarn workspaces focus twenty-monorepo twenty-front twenty-front-component-renderer twenty-ui twenty-shared twenty-sdk twenty-client-sdk",
-  "buildCommand": "npx nx run twenty-front:lingui:extract && npx nx run twenty-front:lingui:compile && NODE_OPTIONS=--max-old-space-size=8192 npx nx build twenty-front && cd packages/twenty-front && sh scripts/inject-runtime-env.sh",
-  "outputDirectory": "packages/twenty-front/build",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
-}
