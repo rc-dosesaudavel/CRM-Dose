@@ -10,14 +10,14 @@ O CRM é baseado no [Twenty](https://github.com/twentyhq/twenty), um CRM open so
 
 | O quê | Onde |
 | --- | --- |
-| Funis de venda (pipelines, etapas e regras de passagem) | [docs-dose/funis.md](docs-dose/funis.md) |
-| Objetos e campos personalizados | [docs-dose/campos.md](docs-dose/campos.md) |
-| Publicação (deploy), ambientes e variáveis | [docs-dose/deploy.md](docs-dose/deploy.md) |
-| Integrações (n8n, disparos, anúncios etc.) | [docs-dose/integracoes.md](docs-dose/integracoes.md) |
+| Funis de venda (pipelines, etapas e regras de passagem) | [docs-dose-saudavel/funis.md](docs-dose-saudavel/funis.md) |
+| Objetos e campos personalizados | [docs-dose-saudavel/campos.md](docs-dose-saudavel/campos.md) |
+| Publicação (deploy), ambientes e variáveis | [docs-dose-saudavel/configuracao-e-deploy.md](docs-dose-saudavel/configuracao-e-deploy.md) |
+| Integrações (n8n, disparos, anúncios etc.) | [docs-dose-saudavel/integracoes.md](docs-dose-saudavel/integracoes.md) |
 | Código do Twenty | [packages/](packages/) |
 | Guia técnico do Twenty (comandos, regras de código) | [CLAUDE.md](CLAUDE.md), [AGENTS.md](AGENTS.md), [DESIGN.md](DESIGN.md) |
 
-A documentação própria da Dose Saudável fica em `docs-dose/`, separada de `packages/twenty-docs/` (a documentação original do Twenty), para não se misturar quando o Twenty for atualizado.
+A documentação própria da Dose Saudável fica em `docs-dose-saudavel/`, separada de `packages/twenty-docs/` (a documentação original do Twenty), para não se misturar quando o Twenty for atualizado.
 
 ## Como rodar localmente
 
@@ -29,7 +29,7 @@ A documentação própria da Dose Saudável fica em `docs-dose/`, separada de `p
 
 ### Atenção: arquivos que faltam na cópia
 
-A importação não trouxe os arquivos ocultos da raiz do Twenty (`.gitignore`, `.yarnrc.yml`, `.yarn/`, `.nvmrc`, `.github/`). Sem `.gitignore`, o `node_modules/` e os arquivos `.env` podem acabar sendo enviados ao repositório por engano, e o `yarn install` pode se comportar diferente do esperado. Enquanto esses arquivos não forem restaurados a partir da tag `v2.74.0` do Twenty, confira o `git status` antes de cada commit.
+Se o [PR 3](https://github.com/rc-dosesaudavel/CRM-Dose/pull/3) ainda não tiver entrado: a importação não trouxe os arquivos ocultos da raiz do Twenty (`.gitignore`, `.yarnrc.yml`, `.yarn/`, `.nvmrc`, `.github/`). Sem `.gitignore`, o `node_modules/` e os arquivos `.env` podem acabar sendo enviados ao repositório por engano, e o `yarn install` pode se comportar diferente do esperado. Enquanto esses arquivos não forem restaurados a partir da tag `v2.74.0` do Twenty, confira o `git status` antes de cada commit.
 
 ### Passo a passo
 
@@ -57,11 +57,15 @@ npx nx database:reset twenty-server                   # recriar o banco do zero
 
 As variáveis de ambiente ficam em `packages/twenty-server/.env` e `packages/twenty-front/.env`, criados a partir dos `.env.example`. Nunca envie esses arquivos ao repositório.
 
+## Publicação
+
+O CRM ainda não está publicado. O plano é rodar servidor, worker, PostgreSQL e Redis com Docker Compose num VPS próprio; o front pode ficar na Vercel, que só serve a parte estática. Os detalhes ficam no guia de deploy.
+
 ## Como trabalhar neste repositório
 
-- Mudanças de configuração feitas pela tela do CRM (novos campos, etapas de funil, automações) não ficam no código. Registre-as em `docs-dose/` no mesmo dia, para que a documentação continue sendo a fonte confiável.
+- Mudanças de configuração feitas pela tela do CRM (novos campos, etapas de funil, automações) não ficam no código. Registre-as em `docs-dose-saudavel/` no mesmo dia, para que a documentação continue sendo a fonte confiável.
 - Mudanças de código entram por pull request, nunca direto na `main`.
-- Para atualizar a versão do Twenty, anote em [docs-dose/deploy.md](docs-dose/deploy.md) a versão de origem, a de destino e o que mudou.
+- Para atualizar a versão do Twenty, anote no guia de deploy a versão de origem, a de destino e o que mudou.
 
 ## Links
 
