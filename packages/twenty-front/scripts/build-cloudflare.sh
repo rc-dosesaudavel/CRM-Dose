@@ -5,4 +5,8 @@ set -e
 npx nx run twenty-front:lingui:extract
 npx nx run twenty-front:lingui:compile
 NODE_OPTIONS="--max-old-space-size=6144" npx nx build twenty-front
-cd packages/twenty-front && sh scripts/inject-runtime-env.sh
+
+# Without the variable the front calls its own origin, so a first deploy still works before the API exists.
+if [ -n "$REACT_APP_SERVER_BASE_URL" ]; then
+  cd packages/twenty-front && sh scripts/inject-runtime-env.sh
+fi
