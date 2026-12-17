@@ -1,4 +1,4 @@
-> Cópia do zip "DOSE SAUDÁVEL - COMERCIAL" recebido em 17/12/2026, sem nomes de clientes. Export do Notion; o que mudou depois está em [06-sincronizacao-17-12.md](../06-sincronizacao-17-12.md).
+> Cópia do zip "DOSE SAUDÁVEL - COMERCIAL" recebido em 17/12/2026, sem nomes de clientes. Export do Notion; o que mudou depois está em [08-sincronizacao-17-12.md](../08-sincronizacao-17-12.md).
 
 # BACKLOG - INFRA x COMERCIAL
 

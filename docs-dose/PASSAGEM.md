@@ -1,7 +1,7 @@
 # Passagem — CRM da DOSE (Twenty): estado e próximas tarefas
 
 > **Para a próxima conta ou agente Claude.** Este arquivo basta para continuar sem a conversa original.
-> Última atualização: **17/12/2026**, ao fim da sessão de estudo e planejamento. Atualize este arquivo ao terminar cada tarefa.
+> Última atualização: **17/12/2026, noite** (Tarefas 1 a 4 do roteiro entregues; modelo 0.2.0 no PR 6). Atualize este arquivo ao terminar cada tarefa.
 
 ## Prompt para começar uma sessão nova
 Cole isto na sessão nova, aberta em `~/GitHub/DOSE/CRM-Dose`:
@@ -41,7 +41,7 @@ Cole isto na sessão nova, aberta em `~/GitHub/DOSE/CRM-Dose`:
 | **App do modelo**: `modelo/modelo-crm.json` (única fonte), `scripts/gerar-modelo.mjs`, `src/` gerado | `CRM-Dose/dose-apps/comercial/` | Commitado (merge `02395847`); `node_modules` não instalado; **falta `.oxlintrc.json`**, que o script `lint` usa |
 | Doc do GHL (subconta, API, `ghl_field_map`, pipelines, ressalvas) | `~/GitHub/DOSE/ds-revenue-dash/docs/sistemas/ghl.md` | Outro repo (só leitura daqui) |
 | Decisões gerais da DOSE | `~/GitHub/DOSE/ds-revenue-dash/docs/decisoes.md` | Outro repo |
-| Docs da operação de 15/12 (comercial e suporte) | Com o Raphael, **fora dos repos** (têm dados pessoais) | — |
+| Docs da operação de 15/12 (comercial e suporte), mapa da jornada, backlog e tarefas do Notion | `docs/dose-comercial/referencias/` (cópias **sem** nomes de leads) e `docs/dose-comercial/08-sincronizacao-17-12.md` | Commitado na `main` (17/12) |
 
 **Hierarquia em conflito:**
 1. `docs/dose-comercial/04-decisoes.md` e o modelo;
@@ -62,7 +62,18 @@ Conflito sem registro: perguntar ao Raphael.
   - limite da API: 100 requisições por minuto por workspace; `/rest/batch` com até 200 registros e `?upsert=true`.
 - Commits na `main`: `9345061a` (docs 01–10), `9b133276` (doc 11) `09a80be7` (doc 12 e esta passagem) e o merge `02395847` (modelo 0.1.0 versionado sem alteração, branch `chore/modelo-crm-0.1.0`). **Nenhum push.**
 
-## Próxima tarefa: Fase 1, parte técnica (pode começar sem decisão nova)
+
+### Sessão da noite de 17/12 (conta monetizacao@)
+- Tarefa 1: `docs/dose-comercial/05-mapa-de-fontes.md`.
+- Zip do Comercial conferido contra n8n (63 fluxos citados existem), Supabase e repo: `docs/dose-comercial/08-sincronizacao-17-12.md`; documento-mestre atualizado com a operação de 15/12 (ok do Raphael).
+- Tarefa 2: modelo **0.2.0** no PR 6 (branch `claude/project-thread-glpkpe`): gerador emite `isUnique`; 5 campos únicos; `idGhl`, `idGhlOportunidade`, `MIGRACAO_GHL`; produtos, cenários, etapa `LINK_ENVIADO`, Assiny, datas do funil e motivo de ganho. Gerador e typecheck ok. **Sem merge e sem apply.**
+- Tarefa 3: `docs/dose-comercial/06-runbook-implantacao.md` (nada executado na VPS; sem instância de teste nesta sessão).
+- Tarefa 4: `docs/dose-comercial/07-integracao-n8n.md` (nenhum fluxo criado).
+
+## Próxima tarefa: Fase 2 (teste local) depois do merge do PR 6
+A Fase 1 abaixo já foi feita no PR 6; fica como registro.
+
+### (Feito) Fase 1, parte técnica
 Objetivo: deixar o modelo pronto para carga idempotente. É **código**, então vai em branch e PR.
 
 ### Pré-passos

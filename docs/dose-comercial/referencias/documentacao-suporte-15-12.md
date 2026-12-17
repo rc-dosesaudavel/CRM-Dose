@@ -1,4 +1,4 @@
-> Cópia do zip "DOSE SAUDÁVEL - COMERCIAL" recebido em 17/12/2026, sem nomes de clientes. Retrato de 15/12; o que mudou depois está em [06-sincronizacao-17-12.md](../06-sincronizacao-17-12.md).
+> Cópia do zip "DOSE SAUDÁVEL - COMERCIAL" recebido em 17/12/2026, sem nomes de clientes. Retrato de 15/12; o que mudou depois está em [08-sincronizacao-17-12.md](../08-sincronizacao-17-12.md).
 
 # Documentação do suporte e das mudanças já feitas
 

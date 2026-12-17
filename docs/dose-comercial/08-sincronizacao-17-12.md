@@ -32,7 +32,7 @@ O zip trouxe a documentação do Comercial e do Suporte (retrato de 15/12), o ma
 
 ## 4. Onde o zip diverge dos documentos deste repositório
 
-Nenhum destes pontos foi alterado no documento-mestre: cada um precisa do ok do Raphael.
+Com o ok do Raphael (17/12, "pode atualizar tudo"), o documento-mestre foi atualizado com estes fatos e o modelo 0.2.0 (PR 6) passou a cobri-los.
 
 | Documento-mestre diz | O zip (15/12) e o n8n mostram |
 |---|---|
@@ -53,13 +53,13 @@ Nenhum destes pontos foi alterado no documento-mestre: cada um precisa do ok do 
 - Base de dúvidas novas com página diária para a Marina responder (cerca de 1 h por dia).
 - Testes A/B de disparo e de script precisam registrar qual versão gerou cada resultado.
 
-## 6. O que isso muda nas próximas tarefas (sem aplicar)
+## 6. O que isso mudou nas tarefas seguintes
 
-- **Tarefa 2 (modelo):** prever etiqueta ou etapa vinda do Chatwoot, motivo de ganho além do de perda, versão do script/disparo (A/B), marcador de compradora do 90D e lista de produtos com os preços da seção 4.
-- **Tarefa 4 (n8n):** a fonte de conversa é o Chatwoot (caixas 4 do comercial e a21c do suporte), não o GHL; o lead score continua parado em 18/10.
+- **Tarefa 2 (modelo 0.2.0, PR 6):** incluídos etiqueta ou etapa vinda do Chatwoot, motivo de ganho além do de perda, versão do script/disparo (A/B), marcador de compradora do 90D e lista de produtos com os preços da seção 4.
+- **Tarefa 4 ([07-integracao-n8n.md](07-integracao-n8n.md)):** a fonte de conversa é o Chatwoot (caixas 4 do comercial e a21c do suporte), não o GHL; o lead score continua parado em 18/10.
 
 ## 7. Precisa do Raphael
 
-1. Confirmar que o documento-mestre pode adotar os fatos da seção 4 (Chatwoot como canal e preços atuais).
+1. ~~Documento-mestre com os fatos da seção 4~~: feito em 17/12. Falta o Pedro confirmar o valor do upsell (R$ 97 ou R$ 99).
 2. Decidir se as chaves e listas fixas no código dos fluxos devem ir para credenciais e Data Tables (é mudança no n8n, fica com você).
 3. As decisões já pedidas no [mapa de fontes](05-mapa-de-fontes.md) seguem abertas (banco de vendas a ler, acesso ao ds-revenue-dash, hora de entrada no Comercial).
