@@ -1,0 +1,12 @@
+# CRM Comercial — Dose Saudável
+
+Projeto Dose Saudável, sem vínculo com a ROI Ventures. Este repositório é o Twenty (CRM open source) com o modelo do Comercial da Dose.
+
+| Arquivo | Para quê |
+|---|---|
+| [01-documento-mestre.md](01-documento-mestre.md) | Contexto, jornada, leadscore, modelo, integração e plano |
+| [02-dicionario-crm.md](02-dicionario-crm.md) | Todos os campos e listas (gerado do modelo) |
+| [03-rotina-de-atualizacao.md](03-rotina-de-atualizacao.md) | Como uma decisão nova entra no CRM |
+| [04-decisoes.md](04-decisoes.md) | Registro de decisões |
+
+O app com o modelo fica em [`dose-apps/comercial`](../../dose-apps/comercial).

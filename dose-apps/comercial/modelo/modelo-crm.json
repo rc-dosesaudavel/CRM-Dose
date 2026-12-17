@@ -1,0 +1,2217 @@
+{
+  "versao": "0.1.0",
+  "atualizadoEm": "2026-12-17",
+  "app": {
+    "displayName": "Dose Comercial",
+    "description": "Modelo do CRM Comercial da Dose Saudável: jornada, leadscore, pipeline e compras",
+    "universalIdentifier": "79325e5d-7f87-48b7-b8db-95a25bb69e4c"
+  },
+  "objetos": [
+    {
+      "chave": "eventoJornada",
+      "nameSingular": "eventoJornada",
+      "namePlural": "eventosJornada",
+      "labelSingular": "Evento da jornada",
+      "labelPlural": "Eventos da jornada",
+      "icon": "IconTimeline",
+      "descricao": "Um fato observável da jornada da lead (quiz, compra, anamnese, acesso, webinário, comercial)",
+      "posicaoMenu": 1,
+      "universalIdentifier": "6b8b76f9-5b1f-48c0-a8b6-0aec7b13cb3f",
+      "tituloUid": "2064e563-b641-46c8-a4d8-8b4c6f53a183",
+      "menuUid": "60d1c68a-0429-4a3e-a3a5-88d00ea028b5"
+    },
+    {
+      "chave": "compra",
+      "nameSingular": "compra",
+      "namePlural": "compras",
+      "labelSingular": "Compra",
+      "labelPlural": "Compras",
+      "icon": "IconShoppingCart",
+      "descricao": "Uma compra aprovada, reembolsada ou cancelada, com produto, etapa de venda e valor",
+      "posicaoMenu": 2,
+      "universalIdentifier": "7d35869f-b719-4a14-b9c2-705a9d923669",
+      "tituloUid": "f5f33832-a9d6-4efd-af95-613e17fa6979",
+      "menuUid": "ddd965d8-8ad7-4393-822f-e07819665657"
+    }
+  ],
+  "listas": {
+    "canais": [
+      {
+        "value": "META_ADS",
+        "label": "Meta Ads",
+        "color": "blue"
+      },
+      {
+        "value": "INSTAGRAM_ORGANICO",
+        "label": "Instagram orgânico",
+        "color": "pink"
+      },
+      {
+        "value": "BASE",
+        "label": "Base",
+        "color": "gray"
+      },
+      {
+        "value": "GRUPO_WHATSAPP",
+        "label": "Grupo de WhatsApp",
+        "color": "green"
+      },
+      {
+        "value": "INDICACAO",
+        "label": "Indicação",
+        "color": "purple"
+      },
+      {
+        "value": "DIRETO",
+        "label": "Direto",
+        "color": "sky"
+      }
+    ],
+    "funisEntrada": [
+      {
+        "value": "QUIZ_INLEAD",
+        "label": "Quiz (Inlead)",
+        "color": "blue"
+      },
+      {
+        "value": "CHECKOUT_DIRETO",
+        "label": "Checkout direto",
+        "color": "green"
+      },
+      {
+        "value": "CAPTURA_WEBINAR",
+        "label": "Captura de webinário",
+        "color": "orange"
+      },
+      {
+        "value": "GRUPO",
+        "label": "Grupo",
+        "color": "gray"
+      }
+    ],
+    "etapasJornada": [
+      {
+        "value": "QUIZ_RESPONDIDO",
+        "label": "Quiz respondido",
+        "color": "gray"
+      },
+      {
+        "value": "COMPROU_FRONT",
+        "label": "Comprou o front (R$ 37)",
+        "color": "blue"
+      },
+      {
+        "value": "ANAMNESE_PENDENTE",
+        "label": "Anamnese pendente",
+        "color": "yellow"
+      },
+      {
+        "value": "ANAMNESE_PREENCHIDA",
+        "label": "Anamnese preenchida",
+        "color": "sky"
+      },
+      {
+        "value": "ACESSO_ENVIADO",
+        "label": "Acesso enviado",
+        "color": "cyan"
+      },
+      {
+        "value": "ACESSOU_CADEMI",
+        "label": "Acessou a Cademi",
+        "color": "turquoise"
+      },
+      {
+        "value": "VIU_UPSELL",
+        "label": "Viu o upsell",
+        "color": "orange"
+      },
+      {
+        "value": "COMPROU_UPSELL",
+        "label": "Comprou o upsell",
+        "color": "green"
+      },
+      {
+        "value": "EM_WEBINARIO",
+        "label": "Em webinário",
+        "color": "purple"
+      },
+      {
+        "value": "NO_COMERCIAL",
+        "label": "No Comercial",
+        "color": "red"
+      },
+      {
+        "value": "CLIENTE_FISICO",
+        "label": "Cliente de produto físico",
+        "color": "grass"
+      }
+    ],
+    "marcosJornada": [
+      {
+        "value": "QUIZ_RESPONDIDO",
+        "label": "Quiz respondido",
+        "color": "gray"
+      },
+      {
+        "value": "COMPROU_FRONT",
+        "label": "Comprou o front",
+        "color": "blue"
+      },
+      {
+        "value": "ANAMNESE_PREENCHIDA",
+        "label": "Anamnese preenchida",
+        "color": "sky"
+      },
+      {
+        "value": "ACESSOU_CADEMI",
+        "label": "Acessou a Cademi",
+        "color": "turquoise"
+      },
+      {
+        "value": "VIU_UPSELL",
+        "label": "Viu o upsell",
+        "color": "orange"
+      },
+      {
+        "value": "COMPROU_UPSELL",
+        "label": "Comprou o upsell",
+        "color": "green"
+      },
+      {
+        "value": "VIU_CONTEUDO_PRODUTO",
+        "label": "Viu aula ou ebook de produto",
+        "color": "amber"
+      }
+    ],
+    "eventosWebinario": [
+      {
+        "value": "CONVIDADA",
+        "label": "Convidada",
+        "color": "gray"
+      },
+      {
+        "value": "COMPARECEU",
+        "label": "Compareceu",
+        "color": "blue"
+      },
+      {
+        "value": "SAIU_ANTES_PITCH",
+        "label": "Saiu antes do pitch",
+        "color": "orange"
+      },
+      {
+        "value": "VIU_PITCH",
+        "label": "Viu o pitch",
+        "color": "purple"
+      },
+      {
+        "value": "CLICOU_CHECKOUT",
+        "label": "Clicou no checkout",
+        "color": "red"
+      },
+      {
+        "value": "COMPROU",
+        "label": "Comprou",
+        "color": "green"
+      }
+    ],
+    "tempoPrimeiroAcesso": [
+      {
+        "value": "ATE_1H",
+        "label": "Até 1h",
+        "color": "green"
+      },
+      {
+        "value": "ATE_3H",
+        "label": "Até 3h",
+        "color": "grass"
+      },
+      {
+        "value": "ATE_5H",
+        "label": "Até 5h",
+        "color": "yellow"
+      },
+      {
+        "value": "ATE_12H",
+        "label": "Até 12h",
+        "color": "orange"
+      },
+      {
+        "value": "MAIS_DE_12H",
+        "label": "Mais de 12h",
+        "color": "red"
+      },
+      {
+        "value": "NUNCA_ACESSOU",
+        "label": "Nunca acessou",
+        "color": "gray"
+      }
+    ],
+    "tiers": [
+      {
+        "value": "A",
+        "label": "A",
+        "color": "green"
+      },
+      {
+        "value": "B",
+        "label": "B",
+        "color": "grass"
+      },
+      {
+        "value": "C",
+        "label": "C",
+        "color": "yellow"
+      },
+      {
+        "value": "D",
+        "label": "D",
+        "color": "orange"
+      },
+      {
+        "value": "E",
+        "label": "E",
+        "color": "gray"
+      }
+    ],
+    "faixasEtarias": [
+      {
+        "value": "ATE_39",
+        "label": "Até 39",
+        "color": "sky"
+      },
+      {
+        "value": "DE_40_A_44",
+        "label": "40 a 44",
+        "color": "blue"
+      },
+      {
+        "value": "DE_45_A_49",
+        "label": "45 a 49",
+        "color": "iris"
+      },
+      {
+        "value": "DE_50_A_54",
+        "label": "50 a 54",
+        "color": "purple"
+      },
+      {
+        "value": "DE_55_A_59",
+        "label": "55 a 59",
+        "color": "plum"
+      },
+      {
+        "value": "MAIS_DE_60",
+        "label": "60 ou mais",
+        "color": "pink"
+      }
+    ],
+    "produtos": [
+      {
+        "value": "FRONT_37",
+        "label": "Front R$ 37 (curso, ebook, app)",
+        "color": "blue"
+      },
+      {
+        "value": "UPSELL_DIETA_PERSONALIZADA",
+        "label": "Upsell Dieta Personalizada",
+        "color": "sky"
+      },
+      {
+        "value": "COMBO_RECUPERACAO",
+        "label": "Combo da recuperação",
+        "color": "orange"
+      },
+      {
+        "value": "THERMO_DOSE",
+        "label": "Thermo Dose",
+        "color": "red"
+      },
+      {
+        "value": "DOSE_VIDA",
+        "label": "Dose Vida",
+        "color": "green"
+      },
+      {
+        "value": "OUTRO",
+        "label": "Outro",
+        "color": "gray"
+      }
+    ],
+    "gateways": [
+      {
+        "value": "HOTMART",
+        "label": "Hotmart",
+        "color": "orange"
+      },
+      {
+        "value": "BRAIP",
+        "label": "Braip",
+        "color": "blue"
+      },
+      {
+        "value": "OUTRO",
+        "label": "Outro",
+        "color": "gray"
+      }
+    ],
+    "origensEscrita": [
+      {
+        "value": "N8N_SYNC",
+        "label": "n8n (tempo real)",
+        "color": "blue"
+      },
+      {
+        "value": "N8N_LOTE",
+        "label": "n8n (lote)",
+        "color": "sky"
+      },
+      {
+        "value": "AGENTE_IA",
+        "label": "Agente de IA",
+        "color": "purple"
+      },
+      {
+        "value": "MANUAL",
+        "label": "Manual",
+        "color": "gray"
+      }
+    ],
+    "etapasComercial": [
+      {
+        "value": "NOVA",
+        "label": "Nova",
+        "color": "gray",
+        "descricao": "Lead entrou no Comercial com cenário e Tier"
+      },
+      {
+        "value": "CONTATADA",
+        "label": "Contatada",
+        "color": "sky",
+        "descricao": "Primeira tentativa de contato registrada"
+      },
+      {
+        "value": "CONECTADA",
+        "label": "Conectada",
+        "color": "blue",
+        "descricao": "A lead respondeu"
+      },
+      {
+        "value": "PROPOSTA_RECEBIDA",
+        "label": "Proposta recebida",
+        "color": "purple",
+        "descricao": "A lead abriu ou respondeu à condição"
+      },
+      {
+        "value": "GANHA",
+        "label": "Ganha",
+        "color": "green",
+        "descricao": "Pagamento aprovado confirmado pelo checkout"
+      },
+      {
+        "value": "PERDIDA",
+        "label": "Perdida",
+        "color": "red",
+        "descricao": "Motivo de perda obrigatório"
+      }
+    ],
+    "cenariosEntrada": [
+      {
+        "value": "WEB_SAIU_ANTES_PITCH",
+        "label": "Saiu antes do pitch",
+        "color": "orange"
+      },
+      {
+        "value": "WEB_VIU_PITCH_SEM_CLIQUE",
+        "label": "Viu o pitch e não clicou",
+        "color": "purple"
+      },
+      {
+        "value": "WEB_CHECKOUT_ABANDONADO",
+        "label": "Clicou no checkout e não comprou",
+        "color": "red"
+      },
+      {
+        "value": "WEB_NAO_COMPARECEU_2D",
+        "label": "Não compareceu em 2 dias",
+        "color": "gray"
+      },
+      {
+        "value": "UPSELL_NAO_COMPROU",
+        "label": "Saiu do upsell sem comprar",
+        "color": "yellow"
+      },
+      {
+        "value": "RECEPTIVO_CONTEUDO_PRODUTO",
+        "label": "Receptivo: viu conteúdo de produto",
+        "color": "green"
+      }
+    ],
+    "rotasSdr": [
+      {
+        "value": "CHECKOUT_DIRETO",
+        "label": "Link do checkout direto",
+        "color": "green"
+      },
+      {
+        "value": "GIOVANNI_WHATSAPP",
+        "label": "Giovanni (WhatsApp)",
+        "color": "blue"
+      },
+      {
+        "value": "THIAGO_LIGACAO",
+        "label": "Thiago (ligação)",
+        "color": "purple"
+      },
+      {
+        "value": "SO_AGENTE_SDR",
+        "label": "Só agente SDR",
+        "color": "gray"
+      }
+    ],
+    "disparos": [
+      {
+        "value": "D1_ENVIADO",
+        "label": "D+1 enviado",
+        "color": "blue"
+      },
+      {
+        "value": "FOLLOWUP_1",
+        "label": "Follow-up 1",
+        "color": "sky"
+      },
+      {
+        "value": "FOLLOWUP_2",
+        "label": "Follow-up 2",
+        "color": "cyan"
+      }
+    ],
+    "engajamentoComercial": [
+      {
+        "value": "RESPONDEU",
+        "label": "Respondeu",
+        "color": "green"
+      },
+      {
+        "value": "MANDOU_AUDIO",
+        "label": "Mandou áudio",
+        "color": "purple"
+      },
+      {
+        "value": "SEM_RESPOSTA_48H",
+        "label": "48h sem resposta",
+        "color": "gray"
+      }
+    ],
+    "motivosPerda": [
+      {
+        "value": "SEM_ORCAMENTO",
+        "label": "Sem orçamento",
+        "color": "red",
+        "descricao": "Dono: Aquisição e quiz"
+      },
+      {
+        "value": "SEM_FIT",
+        "label": "Sem fit",
+        "color": "orange",
+        "descricao": "Dono: Aquisição e quiz"
+      },
+      {
+        "value": "SEM_URGENCIA",
+        "label": "Sem urgência",
+        "color": "yellow",
+        "descricao": "Dono: discurso comercial"
+      },
+      {
+        "value": "SEM_AUTORIDADE",
+        "label": "Sem autoridade para decidir",
+        "color": "amber",
+        "descricao": "Dono: discurso comercial"
+      },
+      {
+        "value": "ESCOLHEU_CONCORRENTE",
+        "label": "Escolheu concorrente",
+        "color": "purple",
+        "descricao": "Dono: oferta"
+      },
+      {
+        "value": "SEM_RESPOSTA",
+        "label": "Sem resposta",
+        "color": "gray",
+        "descricao": "Dono: cadência"
+      },
+      {
+        "value": "DADO_INVALIDO",
+        "label": "Dado inválido",
+        "color": "brown",
+        "descricao": "Dono: formulário"
+      }
+    ],
+    "fontesRegistro": [
+      {
+        "value": "ANOTACAO",
+        "label": "Anotação do vendedor",
+        "color": "gray"
+      },
+      {
+        "value": "CONVERSA",
+        "label": "Conversa no WhatsApp",
+        "color": "green"
+      },
+      {
+        "value": "LIGACAO",
+        "label": "Ligação",
+        "color": "purple"
+      }
+    ],
+    "tiposEvento": [
+      {
+        "value": "QUIZ_RESPONDIDO",
+        "label": "Quiz respondido",
+        "color": "gray"
+      },
+      {
+        "value": "COMPRA_APROVADA",
+        "label": "Compra aprovada",
+        "color": "green"
+      },
+      {
+        "value": "CARRINHO_ABANDONADO",
+        "label": "Carrinho abandonado",
+        "color": "orange"
+      },
+      {
+        "value": "PIX_GERADO_NAO_PAGO",
+        "label": "PIX gerado e não pago",
+        "color": "amber"
+      },
+      {
+        "value": "REEMBOLSO",
+        "label": "Reembolso",
+        "color": "red"
+      },
+      {
+        "value": "ANAMNESE_CONVITE_ENVIADO",
+        "label": "Convite da anamnese enviado",
+        "color": "sky"
+      },
+      {
+        "value": "ANAMNESE_PREENCHIDA",
+        "label": "Anamnese preenchida",
+        "color": "blue"
+      },
+      {
+        "value": "ACESSO_MAGIC_LINK_ENVIADO",
+        "label": "Magic link enviado",
+        "color": "cyan"
+      },
+      {
+        "value": "ACESSO_ENTREGA_ADICIONADA",
+        "label": "Entrega adicionada",
+        "color": "turquoise"
+      },
+      {
+        "value": "ACESSO_ENTREGA_ERRO",
+        "label": "Entrega com erro",
+        "color": "crimson"
+      },
+      {
+        "value": "UPSELL_VIU_VIDEO",
+        "label": "Upsell: viu o vídeo",
+        "color": "yellow"
+      },
+      {
+        "value": "UPSELL_CLICOU",
+        "label": "Upsell: clicou no link",
+        "color": "orange"
+      },
+      {
+        "value": "UPSELL_COMPROU",
+        "label": "Upsell: comprou",
+        "color": "grass"
+      },
+      {
+        "value": "CADEMI_PRIMEIRO_ACESSO",
+        "label": "Cademi: 1º acesso",
+        "color": "jade"
+      },
+      {
+        "value": "CADEMI_AULA_ASSISTIDA",
+        "label": "Cademi: aula assistida",
+        "color": "mint"
+      },
+      {
+        "value": "CADEMI_VIU_CONTEUDO_PRODUTO",
+        "label": "Cademi: viu aula ou ebook de produto",
+        "color": "lime"
+      },
+      {
+        "value": "WEB_CONVIDADA",
+        "label": "Webinário: convidada",
+        "color": "gray"
+      },
+      {
+        "value": "WEB_COMPARECEU",
+        "label": "Webinário: compareceu",
+        "color": "blue"
+      },
+      {
+        "value": "WEB_SAIU_ANTES_PITCH",
+        "label": "Webinário: saiu antes do pitch",
+        "color": "orange"
+      },
+      {
+        "value": "WEB_VIU_PITCH",
+        "label": "Webinário: viu o pitch",
+        "color": "purple"
+      },
+      {
+        "value": "WEB_CLICOU_CHECKOUT",
+        "label": "Webinário: clicou no checkout",
+        "color": "red"
+      },
+      {
+        "value": "COM_DISPARO_ENVIADO",
+        "label": "Comercial: disparo enviado",
+        "color": "sky"
+      },
+      {
+        "value": "COM_RESPOSTA_RECEBIDA",
+        "label": "Comercial: resposta recebida",
+        "color": "green"
+      },
+      {
+        "value": "COM_GANHO",
+        "label": "Comercial: ganho",
+        "color": "grass"
+      },
+      {
+        "value": "COM_PERDA",
+        "label": "Comercial: perda",
+        "color": "red"
+      }
+    ],
+    "etapasEvento": [
+      {
+        "value": "QUIZ",
+        "label": "Quiz",
+        "color": "gray"
+      },
+      {
+        "value": "CHECKOUT",
+        "label": "Checkout",
+        "color": "green"
+      },
+      {
+        "value": "ANAMNESE",
+        "label": "Anamnese",
+        "color": "sky"
+      },
+      {
+        "value": "ACESSO",
+        "label": "Acesso",
+        "color": "cyan"
+      },
+      {
+        "value": "UPSELL",
+        "label": "Upsell",
+        "color": "orange"
+      },
+      {
+        "value": "AREA_MEMBROS",
+        "label": "Área de membros",
+        "color": "turquoise"
+      },
+      {
+        "value": "WEBINARIO",
+        "label": "Webinário",
+        "color": "purple"
+      },
+      {
+        "value": "COMERCIAL",
+        "label": "Comercial",
+        "color": "red"
+      }
+    ],
+    "fontesEvento": [
+      {
+        "value": "INLEAD",
+        "label": "Inlead",
+        "color": "blue"
+      },
+      {
+        "value": "HOTMART",
+        "label": "Hotmart",
+        "color": "orange"
+      },
+      {
+        "value": "BRAIP",
+        "label": "Braip",
+        "color": "sky"
+      },
+      {
+        "value": "FORMULARIO_ANAMNESE",
+        "label": "Formulário da anamnese",
+        "color": "cyan"
+      },
+      {
+        "value": "CADEMI",
+        "label": "Cademi",
+        "color": "turquoise"
+      },
+      {
+        "value": "HOTWEBINAR",
+        "label": "HotWebinar",
+        "color": "purple"
+      },
+      {
+        "value": "SENDFLOW",
+        "label": "SendFlow",
+        "color": "green"
+      },
+      {
+        "value": "MANYCHAT",
+        "label": "ManyChat",
+        "color": "pink"
+      },
+      {
+        "value": "CHATWOOT",
+        "label": "Chatwoot",
+        "color": "iris"
+      },
+      {
+        "value": "GHL",
+        "label": "GHL",
+        "color": "amber"
+      },
+      {
+        "value": "CRM",
+        "label": "CRM (Twenty)",
+        "color": "gray"
+      },
+      {
+        "value": "OUTRO",
+        "label": "Outro",
+        "color": "brown"
+      }
+    ],
+    "etapasVenda": [
+      {
+        "value": "FRONT",
+        "label": "Front",
+        "color": "blue"
+      },
+      {
+        "value": "UPSELL",
+        "label": "Upsell",
+        "color": "sky"
+      },
+      {
+        "value": "WEBINARIO",
+        "label": "Webinário",
+        "color": "purple"
+      },
+      {
+        "value": "RECUPERACAO",
+        "label": "Recuperação",
+        "color": "orange"
+      },
+      {
+        "value": "COMERCIAL",
+        "label": "Comercial",
+        "color": "red"
+      },
+      {
+        "value": "METEORICO",
+        "label": "Meteórico",
+        "color": "amber"
+      }
+    ],
+    "statusCompra": [
+      {
+        "value": "APROVADA",
+        "label": "Aprovada",
+        "color": "green"
+      },
+      {
+        "value": "REEMBOLSADA",
+        "label": "Reembolsada",
+        "color": "orange"
+      },
+      {
+        "value": "CHARGEBACK",
+        "label": "Chargeback",
+        "color": "red"
+      },
+      {
+        "value": "CANCELADA",
+        "label": "Cancelada",
+        "color": "gray"
+      }
+    ]
+  },
+  "campos": [
+    {
+      "objeto": "person",
+      "categoria": "Identificação",
+      "name": "idSupabase",
+      "label": "ID no Supabase",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "UUID da pessoa no Supabase da monetização; elo com o registro completo",
+      "icon": "IconDatabase",
+      "universalIdentifier": "422cd382-0271-4d85-89bf-2a73bd39cd14"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Identificação",
+      "name": "idCademi",
+      "label": "ID na Cademi",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Suporte à entrega",
+      "icon": "IconSchool",
+      "universalIdentifier": "75f25463-f2bb-4c7e-bc1e-9a8629360b6e"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Identificação",
+      "name": "idManychat",
+      "label": "ID no ManyChat",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Permite pedir disparo pontual",
+      "icon": "IconBrandMessenger",
+      "universalIdentifier": "337492ec-d00e-4904-9605-75eb3ee31254"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Identificação",
+      "name": "idChatwoot",
+      "label": "ID no Chatwoot",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Conversa do agente de Suporte ou do SDR",
+      "icon": "IconMessages",
+      "universalIdentifier": "e91682ff-812f-4694-afcd-5e9c09f9e73e"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgCanalPrimeiro",
+      "label": "Canal de entrada",
+      "tipo": "SELECT",
+      "lista": "canais",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Grava só se vazio",
+      "icon": "IconRoute",
+      "universalIdentifier": "08b4f829-67c3-4357-85e0-6351200b70e0",
+      "opcaoUids": {
+        "META_ADS": "f7bba4aa-82f9-426e-98cb-daf2b62c7168",
+        "INSTAGRAM_ORGANICO": "b5bc2faa-8703-4dcf-a9e5-bd273cad5f3d",
+        "BASE": "bae78e9b-b59b-427d-b6b6-f0c598f9179d",
+        "GRUPO_WHATSAPP": "03119055-b669-4534-9c35-2c71e8be238f",
+        "INDICACAO": "25e9fe82-55d6-43e5-a35c-2d2905454884",
+        "DIRETO": "91009bb3-040c-4534-a087-f8acd3d72961"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgCanalAtual",
+      "label": "Canal atual",
+      "tipo": "SELECT",
+      "lista": "canais",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Sempre sobrescreve",
+      "icon": "IconRoute2",
+      "universalIdentifier": "7bf32b87-6e24-416d-8d1c-7ef3c215ae74",
+      "opcaoUids": {
+        "META_ADS": "7a323d3d-004e-46e6-9d1b-4977f5835768",
+        "INSTAGRAM_ORGANICO": "68e67987-e982-4606-9975-13a5c2159226",
+        "BASE": "7af664e5-ec2f-4878-9792-119d599c037b",
+        "GRUPO_WHATSAPP": "8798bdf3-3342-4cd7-88a6-f0d45252b627",
+        "INDICACAO": "b1f26b62-4be4-48fa-b960-087d83108bf2",
+        "DIRETO": "342c2b8c-7465-45c4-a064-db3eb341d7de"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgCanalAcumulado",
+      "label": "Canais por onde passou",
+      "tipo": "MULTI_SELECT",
+      "lista": "canais",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "União sem duplicar; nunca remove",
+      "icon": "IconRoute",
+      "universalIdentifier": "483cb308-bd81-4802-b974-34bd4ae9a836",
+      "opcaoUids": {
+        "META_ADS": "55340345-968c-4668-b42f-fc124fdb6c85",
+        "INSTAGRAM_ORGANICO": "44844d19-fe84-4a68-8961-b664cea42438",
+        "BASE": "f36a347a-cccb-44b4-86a9-5079c2558077",
+        "GRUPO_WHATSAPP": "fe0e9435-97f4-479a-b08f-4ca575c88abf",
+        "INDICACAO": "64595e93-14d2-4ddd-b634-8e0ee6dd6c39",
+        "DIRETO": "e007e0e0-3027-4f63-9094-9677adf7212e"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgCampanhaPrimeira",
+      "label": "Campanha de entrada",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "utm_campaign cru; convenção de nomes do Jonas",
+      "icon": "IconSpeakerphone",
+      "universalIdentifier": "2d99ccdc-a946-4de3-b068-1565278a395c"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgCampanhaAtual",
+      "label": "Campanha atual",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "utm_campaign da última entrada",
+      "icon": "IconSpeakerphone",
+      "universalIdentifier": "4b88501e-6627-40e8-8ed1-f1da4fcf6a26"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgFunilEntrada",
+      "label": "Funil de entrada",
+      "tipo": "SELECT",
+      "lista": "funisEntrada",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Grava só se vazio",
+      "icon": "IconFilter",
+      "universalIdentifier": "efd9dac0-dde6-4936-8890-f67cc9bdd18e",
+      "opcaoUids": {
+        "QUIZ_INLEAD": "e5beb8d1-1a5b-4a3e-8de4-739cae92a4eb",
+        "CHECKOUT_DIRETO": "62c20bb8-0374-4760-9c6f-29ceb6d59c30",
+        "CAPTURA_WEBINAR": "87517e0e-350f-4e5c-b0c1-604e1f963ae2",
+        "GRUPO": "d77c27a2-9ad1-4faf-b067-d50b9e5befd1"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgIniciativaEntrada",
+      "label": "Iniciativa de entrada",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Padrão tipo-produto-mmaa (ex.: webinar-thermo-1226)",
+      "icon": "IconFlag",
+      "universalIdentifier": "27ba356f-dda3-4317-9fdd-d5560501b26e"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Origem e atribuição",
+      "name": "orgIniciativaAtual",
+      "label": "Iniciativa atual",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb→crm",
+      "regra": "Iniciativa que trabalha a lead agora",
+      "icon": "IconFlag",
+      "universalIdentifier": "121ee7ed-faad-49d6-acda-ffd5eed9beb9"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Jornada",
+      "name": "jorEtapaAtual",
+      "label": "Etapa da jornada",
+      "tipo": "SELECT",
+      "lista": "etapasJornada",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Última etapa alcançada; só avança",
+      "icon": "IconStairs",
+      "universalIdentifier": "29830c68-e673-468a-839f-cf0634ddd253",
+      "opcaoUids": {
+        "QUIZ_RESPONDIDO": "566f27fc-8599-4381-a600-fb6b71657026",
+        "COMPROU_FRONT": "e18b9c0e-def7-4c68-a577-f9f94b38344c",
+        "ANAMNESE_PENDENTE": "077296f4-064f-4aff-83ab-26b78d7d3cf2",
+        "ANAMNESE_PREENCHIDA": "ca350b18-cb7c-491b-a5b9-7229d1550203",
+        "ACESSO_ENVIADO": "49684a8b-c6f4-40ba-9918-4203b9ecab19",
+        "ACESSOU_CADEMI": "0bdeb940-8e5f-4e3a-9c59-c3229c0b4d2a",
+        "VIU_UPSELL": "d1bf4d03-b10b-4f1b-8c90-8d0c8c59a54f",
+        "COMPROU_UPSELL": "e671c32c-1d83-4e9e-98de-0f8986ffb55f",
+        "EM_WEBINARIO": "c79d5b71-e924-4b73-b713-57ad216f67e9",
+        "NO_COMERCIAL": "3f6eb78b-ce52-4eda-a989-567ef1cbb3f6",
+        "CLIENTE_FISICO": "8f922abe-1b4f-4ba5-a9af-c9fe3f702796"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Jornada",
+      "name": "jorMarcos",
+      "label": "Marcos da jornada",
+      "tipo": "MULTI_SELECT",
+      "lista": "marcosJornada",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "Tudo o que a lead já fez; nunca remove",
+      "icon": "IconChecklist",
+      "universalIdentifier": "f48f5e36-e85d-4e3e-a3be-6575dce61751",
+      "opcaoUids": {
+        "QUIZ_RESPONDIDO": "3c50bad8-e3c2-4ee7-b95f-8ffe56111484",
+        "COMPROU_FRONT": "07e5bc9c-8208-4731-854d-73856525ba29",
+        "ANAMNESE_PREENCHIDA": "59dbef34-71d3-45e4-b03e-823de35cb013",
+        "ACESSOU_CADEMI": "d40f2740-8085-4cf8-8104-be184b31125c",
+        "VIU_UPSELL": "dfd749d8-b7d2-4ac6-8518-dd52c139494d",
+        "COMPROU_UPSELL": "07d9ec89-eadf-44f0-b648-2dead9d6aeef",
+        "VIU_CONTEUDO_PRODUTO": "72e3da58-2f9c-4564-876c-0c626cec9e88"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Jornada",
+      "name": "jorEventosWebinario",
+      "label": "Eventos do webinário",
+      "tipo": "MULTI_SELECT",
+      "lista": "eventosWebinario",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Reflete o último webinário da lead; zera a cada novo convite",
+      "icon": "IconPresentation",
+      "universalIdentifier": "cba47b6f-7f10-4744-9c75-285aac2145b0",
+      "opcaoUids": {
+        "CONVIDADA": "173a3398-0fa8-4817-86ee-2721f436c482",
+        "COMPARECEU": "b6ad7194-2f23-4825-a9b9-cd389646451c",
+        "SAIU_ANTES_PITCH": "694045a4-e508-494d-9155-b3e4c12722b5",
+        "VIU_PITCH": "e4b56a93-4af6-4319-ab4f-6e0407f2bec2",
+        "CLICOU_CHECKOUT": "5ac033b6-53b9-4199-af88-a364933d1c49",
+        "COMPROU": "096538ba-be40-4de0-824b-43176a6c35ed"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Jornada",
+      "name": "jorTempoPrimeiroAcesso",
+      "label": "Tempo até o 1º acesso",
+      "tipo": "SELECT",
+      "lista": "tempoPrimeiroAcesso",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Faixa entre a compra e o 1º acesso na Cademi",
+      "icon": "IconClockHour4",
+      "universalIdentifier": "bf872438-42a5-4e8d-88e0-dcb10e53a3f7",
+      "opcaoUids": {
+        "ATE_1H": "9313b99b-f4b7-4929-a7e8-d41efab02ea5",
+        "ATE_3H": "b3df7010-c758-4b48-9c28-21915891674c",
+        "ATE_5H": "c77ef3b3-51c3-475c-a8d1-03af8e9113ba",
+        "ATE_12H": "2cf91abe-8436-4065-9fc0-45a064666914",
+        "MAIS_DE_12H": "e4d82bb4-baa7-40f4-9ec3-47058f8e4717",
+        "NUNCA_ACESSOU": "f7c73a4f-2091-4f7d-b4be-9d1e50ff50ff"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Jornada",
+      "name": "jorConvitesWebinario",
+      "label": "Convites de webinário",
+      "tipo": "NUMBER",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "Quantos dias de convite recebeu",
+      "icon": "IconMailForward",
+      "universalIdentifier": "de148257-5fa9-426d-adde-81ee337caf28"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Engajamento",
+      "name": "engWebinariosAssistidos",
+      "label": "Webinários assistidos",
+      "tipo": "NUMBER",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "Soma de presenças",
+      "icon": "IconPlayerPlay",
+      "universalIdentifier": "c0e4097b-1bcf-406c-ab5d-700427b53b53"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Engajamento",
+      "name": "engUltimaLiveEm",
+      "label": "Última live em",
+      "tipo": "DATE",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Data do evento, nunca a data da gravação",
+      "icon": "IconCalendar",
+      "universalIdentifier": "91ea51a7-8547-4dc9-81b7-2320ca7b0a61"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Engajamento",
+      "name": "engViuPitch",
+      "label": "Viu o pitch",
+      "tipo": "BOOLEAN",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Em qualquer webinário",
+      "icon": "IconEye",
+      "universalIdentifier": "0dab581e-f27e-45d1-9eca-9d86b8528558"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Engajamento",
+      "name": "engAulasAssistidas",
+      "label": "Aulas assistidas na Cademi",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Depende da Cademi expor esse dado",
+      "icon": "IconBook",
+      "universalIdentifier": "44a16749-412e-4cf7-be33-a14f5ade0900"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Engajamento",
+      "name": "engResumoJornada",
+      "label": "Resumo da jornada",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Leitura em 5 segundos, ex.: \"front 03/09 · anamnese ok · 2 lives · pitch 09/09\"",
+      "icon": "IconAlignLeft",
+      "universalIdentifier": "02975018-dd84-4da8-8821-54f517ca246a"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaTier",
+      "label": "Faixa do score",
+      "tipo": "SELECT",
+      "lista": "tiers",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Calculada no Supabase; A 80–100, B 65–79, C 45–64, D 25–44, E 0–24",
+      "icon": "IconMedal",
+      "universalIdentifier": "71f06f62-2407-4fc0-a91e-5a6875bab104",
+      "opcaoUids": {
+        "A": "4b7ebc4a-b02f-4337-a65d-15cda21914cb",
+        "B": "7eaa5766-19ff-4bf7-aff3-dacc55a0362b",
+        "C": "7909d916-c209-46c0-8d4a-dbc519c54e4d",
+        "D": "94c4d235-9405-4ceb-829c-383a3a157d6a",
+        "E": "13ef3c50-abe1-46b2-9265-0244bf51ed1b"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaScore",
+      "label": "Leadscore",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "0–100 = Fit + Engajamento",
+      "icon": "IconGauge",
+      "universalIdentifier": "90217744-a552-4e06-a589-2775861fa761"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaFit",
+      "label": "Fit",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "0–100; dinheiro pesa mais, depois necessidade e urgência",
+      "icon": "IconTarget",
+      "universalIdentifier": "501cd2ff-a5af-42b5-a754-b50146e590c3"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaEngajamento",
+      "label": "Engajamento (score)",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "0–100; comportamento na jornada",
+      "icon": "IconActivity",
+      "universalIdentifier": "27f6675b-dc7e-4367-a4d2-6cc28993829f"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaVersaoFormula",
+      "label": "Versão da fórmula",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Ex.: v1.0; obrigatório para comparar coortes",
+      "icon": "IconVersions",
+      "universalIdentifier": "dbde2459-d472-4de1-8933-f2f03b59045a"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaCalculadoEm",
+      "label": "Score calculado em",
+      "tipo": "DATE_TIME",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Data do último cálculo",
+      "icon": "IconClock",
+      "universalIdentifier": "6cb80126-580a-4f78-a01d-3c2357abd8fc"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaObjetivoDeclarado",
+      "label": "Objetivo declarado",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Categoria do quiz, nunca a resposta crua; vira lista quando o quiz for inventariado",
+      "icon": "IconTargetArrow",
+      "universalIdentifier": "31a4948c-63ed-4634-b327-315cdaf5d33c"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaFaixaEtaria",
+      "label": "Faixa etária",
+      "tipo": "SELECT",
+      "lista": "faixasEtarias",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Faixas a validar com a Marina",
+      "icon": "IconCake",
+      "universalIdentifier": "685dfd3d-6dac-4f5c-b2a2-bd95cbb5737e",
+      "opcaoUids": {
+        "ATE_39": "3e418433-0a58-430e-b3a4-06d2a2c64dc7",
+        "DE_40_A_44": "f545ff2d-a2e4-432a-8ab3-cb2f38704ca8",
+        "DE_45_A_49": "47319775-f963-4650-8853-e7687f04d291",
+        "DE_50_A_54": "16afc483-8dd1-4304-b7cc-e373371d691d",
+        "DE_55_A_59": "c76f0fea-76fe-43b0-902f-a9d9a49022cc",
+        "MAIS_DE_60": "924f1317-9507-47ce-a5cc-23b7866183d3"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaAjusteManual",
+      "label": "Ajuste manual do score",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "−20 a +20; exige motivo",
+      "icon": "IconAdjustments",
+      "universalIdentifier": "0bae21f2-a9c3-495f-bbd3-9f3cd6e25e68"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Qualificação",
+      "name": "quaMotivoAjuste",
+      "label": "Motivo do ajuste",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "Obrigatório se houver ajuste",
+      "icon": "IconNote",
+      "universalIdentifier": "536c1633-5e9f-4ad0-ba92-99ce169b102e"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Transacional",
+      "name": "trxLtv",
+      "label": "LTV",
+      "tipo": "CURRENCY",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Compras aprovadas menos reembolsos, em BRL",
+      "icon": "IconCurrencyReal",
+      "universalIdentifier": "574693a6-3290-401a-a507-8d899e02343f"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Transacional",
+      "name": "trxQtdCompras",
+      "label": "Qtd. de compras",
+      "tipo": "NUMBER",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Só aprovadas",
+      "icon": "IconHash",
+      "universalIdentifier": "d2a90b97-bbcb-47b5-89b4-21e1ab873f82"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Transacional",
+      "name": "trxUltimaCompraEm",
+      "label": "Última compra em",
+      "tipo": "DATE",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Data da compra, nunca a data da gravação",
+      "icon": "IconCalendarDollar",
+      "universalIdentifier": "f13a9bfa-0180-4a6a-92a3-5d36e7a6b960"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Produto e entrega",
+      "name": "prdComprado",
+      "label": "Produtos comprados",
+      "tipo": "MULTI_SELECT",
+      "lista": "produtos",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "Nunca perde item; base do LTV",
+      "icon": "IconPackages",
+      "universalIdentifier": "634f9db3-e2bc-4054-a71c-b7b338167d85",
+      "opcaoUids": {
+        "FRONT_37": "97fb7e79-7f0d-42e8-8f15-e9ed9042bf91",
+        "UPSELL_DIETA_PERSONALIZADA": "bd3da368-afe1-4658-8488-4d12bd4d64e7",
+        "COMBO_RECUPERACAO": "615995bf-2aeb-436f-ac02-2447d47062fd",
+        "THERMO_DOSE": "f7a2b355-eb66-4623-8655-cdacaf21e4c8",
+        "DOSE_VIDA": "efeffa64-8dda-40cd-8a8d-037e8ed6afba",
+        "OUTRO": "05742bcd-c215-4cf2-8304-46360cff12e0"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Produto e entrega",
+      "name": "prdAtivo",
+      "label": "Produtos ativos",
+      "tipo": "MULTI_SELECT",
+      "lista": "produtos",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Perde item em reembolso ou expiração; decide a comunicação",
+      "icon": "IconPackage",
+      "universalIdentifier": "dcdcfdd5-9e29-4efd-a386-d0455b8ac3a3",
+      "opcaoUids": {
+        "FRONT_37": "d3e6b4ab-e48f-4ea6-9ddd-bd7b67702071",
+        "UPSELL_DIETA_PERSONALIZADA": "862df8ec-80ec-41e1-93ae-1ecdb56aa769",
+        "COMBO_RECUPERACAO": "820ca441-8649-4899-835e-040c0a94bfd5",
+        "THERMO_DOSE": "399ba6e9-7fd5-4b09-93b5-b1f3001fa5b1",
+        "DOSE_VIDA": "e601f5e6-c573-459b-8f80-2802f362dbd4",
+        "OUTRO": "1f6bb318-af19-4ed0-806e-387e6285472e"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Produto e entrega",
+      "name": "prdEntrada",
+      "label": "Produto de entrada",
+      "tipo": "SELECT",
+      "lista": "produtos",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Produto do primeiro pagamento",
+      "icon": "IconDoorEnter",
+      "universalIdentifier": "df839a85-4363-4ffe-b688-b472d280f03b",
+      "opcaoUids": {
+        "FRONT_37": "64c5ea96-51a0-4737-b26d-e907ba9d16b7",
+        "UPSELL_DIETA_PERSONALIZADA": "a27cf485-9a84-4ae0-83f4-d6f3fecc3f82",
+        "COMBO_RECUPERACAO": "7790352f-836b-423d-b875-b3a71fbd3604",
+        "THERMO_DOSE": "77730772-4fe2-4669-9d48-f5b78d04afd1",
+        "DOSE_VIDA": "82e86c98-269f-46c5-bf36-57780849dfa2",
+        "OUTRO": "0e1b5eca-db91-4f56-87cb-a1c52cec9216"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Produto e entrega",
+      "name": "prdAceitouUpsell",
+      "label": "Aceitou o upsell",
+      "tipo": "BOOLEAN",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconThumbUp",
+      "universalIdentifier": "b580be86-6415-4237-84a0-f647136e66e4"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Produto e entrega",
+      "name": "prdEntregaConfirmada",
+      "label": "Entrega confirmada",
+      "tipo": "BOOLEAN",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Acesso na Cademi confirmado",
+      "icon": "IconCircleCheck",
+      "universalIdentifier": "8cdcb274-be1f-4858-80b4-eae8f0fdd135"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Plataforma e controle",
+      "name": "pltGatewayEntrada",
+      "label": "Gateway de entrada",
+      "tipo": "SELECT",
+      "lista": "gateways",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconCreditCard",
+      "universalIdentifier": "f97632b6-9240-453e-b9ff-432ac7f75719",
+      "opcaoUids": {
+        "HOTMART": "3ec7b494-0fbc-4e62-80d2-555146ab5aeb",
+        "BRAIP": "1c35de12-4ef9-44f6-883b-a6ec1f76b247",
+        "OUTRO": "d1c2cde2-8497-454c-b57e-f1497fdf3b0f"
+      }
+    },
+    {
+      "objeto": "person",
+      "categoria": "Plataforma e controle",
+      "name": "ctlSuprimido",
+      "label": "Suprimido (não contatar)",
+      "tipo": "BOOLEAN",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Espelho da blacklist; o Comercial não edita",
+      "icon": "IconBan",
+      "universalIdentifier": "c2247a8a-1111-402b-bdfa-981e83aaf2d1"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Plataforma e controle",
+      "name": "ctlTeste",
+      "label": "Contato de teste",
+      "tipo": "BOOLEAN",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "Sai de todo relatório",
+      "icon": "IconFlask",
+      "universalIdentifier": "e17d0f4b-f1b1-4a9b-9e38-c49b80c0ce03"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Plataforma e controle",
+      "name": "ctlUltimaExecucao",
+      "label": "Última execução",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "workflow:execução:timestamp",
+      "icon": "IconRobot",
+      "universalIdentifier": "a1f898ef-c533-4ebf-9314-45630b998753"
+    },
+    {
+      "objeto": "person",
+      "categoria": "Plataforma e controle",
+      "name": "ctlOrigemEscrita",
+      "label": "Origem da escrita",
+      "tipo": "SELECT",
+      "lista": "origensEscrita",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "Toda escrita automatizada carimba",
+      "icon": "IconPencil",
+      "universalIdentifier": "8747d704-8f30-4250-9c4b-5b00fbf06a05",
+      "opcaoUids": {
+        "N8N_SYNC": "8a0922a1-9df7-430c-8462-dd9987da25c4",
+        "N8N_LOTE": "f306e819-67f2-4ddb-aae2-96dd5d255278",
+        "AGENTE_IA": "539722ab-82ba-43e6-b75f-d9ef19362c40",
+        "MANUAL": "6211866a-bca3-4806-99af-2c4d4a46c7bd"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comEtapa",
+      "label": "Etapa comercial",
+      "tipo": "SELECT",
+      "lista": "etapasComercial",
+      "padrao": "NOVA",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "Muda quando a lead faz algo observável, não o vendedor",
+      "icon": "IconLayoutKanban",
+      "universalIdentifier": "a9734706-d308-48dd-a244-0366877a1677",
+      "opcaoUids": {
+        "NOVA": "4f396f76-3059-4809-92b3-86debd044649",
+        "CONTATADA": "65c9e262-4174-43c4-965c-070ab88bd239",
+        "CONECTADA": "3942bc75-107b-4340-8c79-16515c764ae7",
+        "PROPOSTA_RECEBIDA": "b7e63206-6e7b-410d-9558-e49f2864a62a",
+        "GANHA": "ea7d5a96-cd0b-435e-940b-a785fb700503",
+        "PERDIDA": "acee868c-e808-46b4-8c11-8b64b625a9e0"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comCenarioEntrada",
+      "label": "Cenário de entrada",
+      "tipo": "SELECT",
+      "lista": "cenariosEntrada",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Define o template do D+1",
+      "icon": "IconSignRight",
+      "universalIdentifier": "8e0fd63b-e4c6-4e8a-aa47-67ee3d7cec99",
+      "opcaoUids": {
+        "WEB_SAIU_ANTES_PITCH": "077b9939-f104-406d-8139-55016d5629d9",
+        "WEB_VIU_PITCH_SEM_CLIQUE": "51348442-ac9a-4b1d-84b2-be41cbbf7ce7",
+        "WEB_CHECKOUT_ABANDONADO": "69749dcb-f2c0-404c-81f2-e423ee364ec7",
+        "WEB_NAO_COMPARECEU_2D": "b5cfd465-e184-47b6-8895-6e4a3cfe4c30",
+        "UPSELL_NAO_COMPROU": "06b57b1a-68d5-4889-bddd-9a69281732b2",
+        "RECEPTIVO_CONTEUDO_PRODUTO": "32b6b41c-3547-4777-af68-f6697d32b0f8"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comTierEntrada",
+      "label": "Faixa na entrada",
+      "tipo": "SELECT",
+      "lista": "tiers",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Foto do Tier quando entrou no Comercial",
+      "icon": "IconMedal",
+      "universalIdentifier": "c5249edd-43f7-410b-ab91-50c6f469925b",
+      "opcaoUids": {
+        "A": "b1b582e6-89a4-4bcc-bf0b-1a458e35777a",
+        "B": "22e4f543-1064-45e1-807c-8e2a19972b00",
+        "C": "5423661f-5854-4fc1-b453-2a1d34970022",
+        "D": "65a71f00-ff5d-4c29-9ea3-025062e98cbd",
+        "E": "817601f2-22e4-428e-910a-a66be0eef040"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comRotaSdr",
+      "label": "Rota do SDR",
+      "tipo": "SELECT",
+      "lista": "rotasSdr",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "Muito áudio/interação → Thiago; objetiva → Giovanni; caso de pagamento → checkout",
+      "icon": "IconArrowsSplit",
+      "universalIdentifier": "abd92854-175e-4241-973c-418670a5d45d",
+      "opcaoUids": {
+        "CHECKOUT_DIRETO": "39ef6b63-80ef-41c6-9830-76474cd159dd",
+        "GIOVANNI_WHATSAPP": "50f16407-f2a3-42a5-9568-fd2a28f1ebe9",
+        "THIAGO_LIGACAO": "8421d80b-82c1-499b-b925-53ddd23defbe",
+        "SO_AGENTE_SDR": "0a211a7c-1e6f-4168-9d8d-524549cd0eb7"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comProdutoOfertado",
+      "label": "Produto ofertado",
+      "tipo": "SELECT",
+      "lista": "produtos",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "O produto do webinário que ela viu",
+      "icon": "IconPackage",
+      "universalIdentifier": "923d63e7-008d-4588-9027-8f8cb26468ed",
+      "opcaoUids": {
+        "FRONT_37": "8a88c8b0-1824-4c4f-8e65-9580050636f4",
+        "UPSELL_DIETA_PERSONALIZADA": "ef4cfa06-2179-4774-acdc-149d4a95f34b",
+        "COMBO_RECUPERACAO": "e2cc52c4-5f9b-46d2-98dd-8a58155758b0",
+        "THERMO_DOSE": "a96dbe58-545b-4526-a9a3-8ecb9c9989fc",
+        "DOSE_VIDA": "b03c60fd-8673-4b14-8c3e-159830aa765a",
+        "OUTRO": "127e54d2-4163-498d-bb02-957613287365"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comValorVespera",
+      "label": "Valor ofertado na véspera",
+      "tipo": "CURRENCY",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "A primeira oferta do Comercial nunca contradiz este valor",
+      "icon": "IconCurrencyReal",
+      "universalIdentifier": "484afbc4-2b70-4b0b-8f22-584ccef13647"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comTemplateVersao",
+      "label": "Versão do template",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "Para os testes A/B",
+      "icon": "IconVersions",
+      "universalIdentifier": "7f8905d0-877d-4af0-9bfd-5cb8fb35ff1f"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comDisparos",
+      "label": "Disparos",
+      "tipo": "MULTI_SELECT",
+      "lista": "disparos",
+      "tempo": "acumulado",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconSend",
+      "universalIdentifier": "ec54b2fa-0684-4294-913b-9cc391244cc4",
+      "opcaoUids": {
+        "D1_ENVIADO": "525f2d36-c696-40ad-8573-da375eda9cf8",
+        "FOLLOWUP_1": "7af1811c-e9a9-4561-924d-749e52aab10e",
+        "FOLLOWUP_2": "40ab456c-106a-4622-9d61-97612df9b9b4"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comEngajamento",
+      "label": "Engajamento na conversa",
+      "tipo": "MULTI_SELECT",
+      "lista": "engajamentoComercial",
+      "tempo": "atual",
+      "escreve": "sb/crm",
+      "regra": "48h sem resposta leva à próxima etapa, salvo combinado",
+      "icon": "IconMessageCircle",
+      "universalIdentifier": "d0819202-d301-4b66-8e1d-5416bb5fa45c",
+      "opcaoUids": {
+        "RESPONDEU": "ad787c10-7e68-464b-8512-a3a26768ac80",
+        "MANDOU_AUDIO": "b896255c-f5fa-480d-8d24-5a70b6228499",
+        "SEM_RESPOSTA_48H": "954d999e-fd07-42f4-afce-92226f2b86aa"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comTentativasContato",
+      "label": "Tentativas de contato",
+      "tipo": "NUMBER",
+      "tempo": "acumulado",
+      "escreve": "sb/crm",
+      "regra": "Incrementa a cada tentativa",
+      "icon": "IconPhoneCall",
+      "universalIdentifier": "7fd7ff46-cc6e-4094-a6fe-1d6ebd6b9625"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comEntrouEm",
+      "label": "Entrou no Comercial em",
+      "tipo": "DATE_TIME",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Meia-noite do dia do webinário, ou logo após o upsell sem webinário",
+      "icon": "IconClockPlay",
+      "universalIdentifier": "b34a6787-8c8a-41f2-8cca-33435fd3bad1"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comProximaAcao",
+      "label": "Próxima ação",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "",
+      "icon": "IconArrowRight",
+      "universalIdentifier": "f5ac1f60-4615-4856-a576-6bb2bcfafe7c"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comProximaAcaoEm",
+      "label": "Próxima ação em",
+      "tipo": "DATE_TIME",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "",
+      "icon": "IconCalendarDue",
+      "universalIdentifier": "228500e6-d154-4abe-a64e-09a9fa02814e"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comMotivoPerda",
+      "label": "Motivo de perda",
+      "tipo": "SELECT",
+      "lista": "motivosPerda",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "Obrigatório na perda; cada motivo tem um dono",
+      "icon": "IconMoodSad",
+      "universalIdentifier": "e50aa043-c981-4cc3-8786-c786af108746",
+      "opcaoUids": {
+        "SEM_ORCAMENTO": "cc58611c-cbb0-4d2b-862e-e62b75e651ba",
+        "SEM_FIT": "b2d06508-6eaa-4daf-aeb8-848c372044f4",
+        "SEM_URGENCIA": "a87b0e55-30f3-4ca7-a7bd-775a81a18c65",
+        "SEM_AUTORIDADE": "3a8dcf7a-6800-48a1-bf2b-be7de6cd21ff",
+        "ESCOLHEU_CONCORRENTE": "45042c54-f614-4036-8af1-0381548fc8f8",
+        "SEM_RESPOSTA": "46ac8a0b-28a8-4062-93e8-462834b00a39",
+        "DADO_INVALIDO": "36e13a5d-4409-433c-94b6-2e5429cf173a"
+      }
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comObjecaoPrincipal",
+      "label": "Objeção principal",
+      "tipo": "TEXT",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "Vira lista quando o catálogo de objeções fechar",
+      "icon": "IconMessageReport",
+      "universalIdentifier": "20f8f828-646b-41cd-b5e4-ffa252ae3703"
+    },
+    {
+      "objeto": "opportunity",
+      "categoria": "Comercial",
+      "name": "comFonteRegistro",
+      "label": "Fonte do registro",
+      "tipo": "SELECT",
+      "lista": "fontesRegistro",
+      "tempo": "atual",
+      "escreve": "crm",
+      "regra": "De onde veio o ganho ou a perda",
+      "icon": "IconNotes",
+      "universalIdentifier": "3d7ce863-1b53-41d2-a39b-692338a89ec4",
+      "opcaoUids": {
+        "ANOTACAO": "e5bec7bc-e498-4767-9df0-f617e1fccfe2",
+        "CONVERSA": "4cf4d0bd-64b9-4525-b8fd-7bbafa762b69",
+        "LIGACAO": "dfb60edf-8747-41a9-ba2c-61d38c8122de"
+      }
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "tipo",
+      "label": "Tipo",
+      "tipo": "SELECT",
+      "lista": "tiposEvento",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconTag",
+      "universalIdentifier": "0b41a8b7-3022-464a-ae15-c8f6891b7cae",
+      "opcaoUids": {
+        "QUIZ_RESPONDIDO": "51353db1-cf7a-4879-8459-bf0316885e19",
+        "COMPRA_APROVADA": "b9b10b51-ba65-47ce-8d7b-4a245ef5e801",
+        "CARRINHO_ABANDONADO": "c67e1376-21c7-4176-aa12-cca44ee8f31a",
+        "PIX_GERADO_NAO_PAGO": "350ef691-78f8-4cb1-8720-0f080fb21e64",
+        "REEMBOLSO": "071a5b3c-0974-45f3-9097-0477c99776c1",
+        "ANAMNESE_CONVITE_ENVIADO": "e332a096-4feb-49b3-8e5b-7e0d81642651",
+        "ANAMNESE_PREENCHIDA": "f7798191-0b40-4142-9ef2-dd16042d6b59",
+        "ACESSO_MAGIC_LINK_ENVIADO": "875a106c-fd63-454a-9c5f-9e1a28658dd3",
+        "ACESSO_ENTREGA_ADICIONADA": "432f57b8-5bf0-47b5-bdbd-cb350ae00463",
+        "ACESSO_ENTREGA_ERRO": "f3d917f9-cb6a-4e4c-9001-a038bca5b238",
+        "UPSELL_VIU_VIDEO": "f60a34a1-71eb-4904-8d7a-4b2f6ca03cdc",
+        "UPSELL_CLICOU": "0610a031-0fe7-4a50-9727-44f695161bff",
+        "UPSELL_COMPROU": "2fd03bae-cc36-4da9-add1-9c9a1b3e443c",
+        "CADEMI_PRIMEIRO_ACESSO": "b9286423-5928-43d0-bd2d-9ed978b5298f",
+        "CADEMI_AULA_ASSISTIDA": "1b0093af-f0d6-4bf6-92e5-ad96558ce7c4",
+        "CADEMI_VIU_CONTEUDO_PRODUTO": "61aa9846-79eb-4849-a467-13884dae3e22",
+        "WEB_CONVIDADA": "43eaf053-1c4e-4d02-ba60-38264f47b356",
+        "WEB_COMPARECEU": "6081334c-86c0-4e9c-9d93-a1d6d7645aff",
+        "WEB_SAIU_ANTES_PITCH": "9f8a0288-3183-4003-b07e-79775f2a69cb",
+        "WEB_VIU_PITCH": "c30e7744-e50a-4ef0-b175-a46648f5b026",
+        "WEB_CLICOU_CHECKOUT": "35b52e32-5526-4bd2-bc55-bd77025cf788",
+        "COM_DISPARO_ENVIADO": "41b341ac-f3a9-4027-9e5c-a55f2240c69d",
+        "COM_RESPOSTA_RECEBIDA": "23e07e02-bcaa-447d-9a02-37fd6058e675",
+        "COM_GANHO": "490d6114-efb9-4aa2-ba5d-6254565b9a90",
+        "COM_PERDA": "36d32f01-e13f-4dda-9eb4-aad93eebedaf"
+      }
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "etapa",
+      "label": "Etapa",
+      "tipo": "SELECT",
+      "lista": "etapasEvento",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconStairs",
+      "universalIdentifier": "e2b3b68f-a19a-45bd-a74b-a64ed4fbd12b",
+      "opcaoUids": {
+        "QUIZ": "53af488d-177e-4ec3-b5c7-c5a5952401c8",
+        "CHECKOUT": "3cc88d23-1ffb-429e-882f-86d30fa79b4e",
+        "ANAMNESE": "12af64b6-78b3-45a4-920b-4a4b2075fa09",
+        "ACESSO": "30193b64-3efc-4a64-b297-a70400d2ef1e",
+        "UPSELL": "0093c9b5-be3b-4ca0-b557-c383f3ba3e61",
+        "AREA_MEMBROS": "108251be-ff10-4a4a-bc2e-3a31453fd85b",
+        "WEBINARIO": "38fccc43-5d39-4b16-868a-73da065eb1d9",
+        "COMERCIAL": "6b188b44-d432-48c8-9d75-82cd3ff73362"
+      }
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "fonte",
+      "label": "Fonte",
+      "tipo": "SELECT",
+      "lista": "fontesEvento",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconPlug",
+      "universalIdentifier": "ab76cef2-d5b2-4e8b-8861-ff91d7b6f6d5",
+      "opcaoUids": {
+        "INLEAD": "ba3c2ed5-a8cc-491e-ae4f-ff335d083db4",
+        "HOTMART": "403ef631-25ac-4f99-b38c-c553e3f5b188",
+        "BRAIP": "e1db8581-2fbd-47bd-ab4f-832d438a9029",
+        "FORMULARIO_ANAMNESE": "cbd1bacd-9d3d-4283-aae1-56de51d5e44c",
+        "CADEMI": "51a0e757-2cf1-432a-961c-26957b969154",
+        "HOTWEBINAR": "50ab9eac-f1a9-435c-b4c5-6848919d0544",
+        "SENDFLOW": "ed29c0fb-aa45-4b17-947d-bb30a37092c4",
+        "MANYCHAT": "2fe65178-ed30-42b9-8301-3cdc1693678b",
+        "CHATWOOT": "59c62756-0d55-4af8-ad81-221250f44b1e",
+        "GHL": "0eb68f32-a9d8-4476-af10-031a71d03e00",
+        "CRM": "340d25bf-aadb-47a6-b03e-9232a2ceb3cc",
+        "OUTRO": "dd9d6df4-582e-4477-9a2e-8344a6c57996"
+      }
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "ocorridoEm",
+      "label": "Ocorrido em",
+      "tipo": "DATE_TIME",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Hora do fato na origem, nunca a hora da gravação",
+      "icon": "IconClock",
+      "universalIdentifier": "63ce92c4-b031-40da-a485-4fc9d20f2dc4"
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "idExterno",
+      "label": "ID externo",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Trava de idempotência: fonte + ID externo nunca repete",
+      "icon": "IconKey",
+      "universalIdentifier": "e422a32e-bd92-4862-b804-37a29934540f"
+    },
+    {
+      "objeto": "eventoJornada",
+      "categoria": "Evento",
+      "name": "detalhe",
+      "label": "Detalhe",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Só informação não clínica",
+      "icon": "IconInfoCircle",
+      "universalIdentifier": "5c209455-0b95-4d24-a84a-f52823c544b5"
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "produto",
+      "label": "Produto",
+      "tipo": "SELECT",
+      "lista": "produtos",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconPackage",
+      "universalIdentifier": "5644f0c4-1073-4fd9-badb-179fcbfaee4c",
+      "opcaoUids": {
+        "FRONT_37": "03d9fd45-c0a9-41aa-bdf3-80e9eb8b305f",
+        "UPSELL_DIETA_PERSONALIZADA": "041bac09-daea-4d10-8966-158e320bd200",
+        "COMBO_RECUPERACAO": "94c957d3-6c63-46ad-9a97-80b7c389da1a",
+        "THERMO_DOSE": "f58c294e-ffe3-4819-98cf-5b3f638833d2",
+        "DOSE_VIDA": "eb0688a6-0837-4c5e-ae34-e6ad76ca14cf",
+        "OUTRO": "a4091d63-62dc-4633-95a9-e3ac36f6056a"
+      }
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "etapaVenda",
+      "label": "Etapa da venda",
+      "tipo": "SELECT",
+      "lista": "etapasVenda",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Qual time vendeu",
+      "icon": "IconStairs",
+      "universalIdentifier": "b9f8e7bb-488c-4176-9384-047266d35566",
+      "opcaoUids": {
+        "FRONT": "749231f8-4600-4f39-887f-a7e6d36eff7f",
+        "UPSELL": "b489590b-241c-4dd5-8760-50197f485799",
+        "WEBINARIO": "3175415b-1b0d-4f55-9ba4-a4c06eaf89da",
+        "RECUPERACAO": "294529db-46d0-4fea-9f46-2c1e2b5802fa",
+        "COMERCIAL": "3b5510a7-1792-441d-a98f-e3e8f3590ef3",
+        "METEORICO": "01b54c72-3d97-4813-8a0b-2dc7aecc724c"
+      }
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "valor",
+      "label": "Valor",
+      "tipo": "CURRENCY",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "BRL, convertido uma vez",
+      "icon": "IconCurrencyReal",
+      "universalIdentifier": "a26160c4-019e-4428-945e-360f473a844c"
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "gateway",
+      "label": "Gateway",
+      "tipo": "SELECT",
+      "lista": "gateways",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconCreditCard",
+      "universalIdentifier": "36742bbd-943a-46b7-8c7a-960e172432ff",
+      "opcaoUids": {
+        "HOTMART": "e4567a17-e0c0-4094-8a5f-63457e4b5356",
+        "BRAIP": "45b0cd28-b85c-4666-ba03-9f5f5af6df05",
+        "OUTRO": "1f65cd6b-ff92-47ed-ab88-a7b4b37c1d55"
+      }
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "status",
+      "label": "Status",
+      "tipo": "SELECT",
+      "lista": "statusCompra",
+      "padrao": "APROVADA",
+      "tempo": "atual",
+      "escreve": "sb",
+      "regra": "",
+      "icon": "IconProgress",
+      "universalIdentifier": "371cc3c2-6830-42f4-bac9-1bbed09ed65b",
+      "opcaoUids": {
+        "APROVADA": "1258f5da-a06e-40c8-b1ef-a944d74324b1",
+        "REEMBOLSADA": "8fa7f713-866d-438e-a35d-119b3cfca25e",
+        "CHARGEBACK": "82aaa98e-6ce1-4b3d-b10f-4f0512947c21",
+        "CANCELADA": "727f1fb8-523c-459b-aa00-a0924049c342"
+      }
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "compradoEm",
+      "label": "Comprado em",
+      "tipo": "DATE_TIME",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Hora do pagamento na origem",
+      "icon": "IconCalendar",
+      "universalIdentifier": "3a38ec85-bd83-483c-b842-bdb5486292b9"
+    },
+    {
+      "objeto": "compra",
+      "categoria": "Compra",
+      "name": "idTransacao",
+      "label": "ID da transação",
+      "tipo": "TEXT",
+      "tempo": "primeiro",
+      "escreve": "sb",
+      "regra": "Trava de idempotência",
+      "icon": "IconKey",
+      "universalIdentifier": "175636a5-9cb2-43c0-aba1-d3d15f46dac0"
+    }
+  ],
+  "relacoes": [
+    {
+      "de": "eventoJornada",
+      "name": "pessoa",
+      "label": "Pessoa",
+      "icon": "IconUser",
+      "para": "person",
+      "inversoName": "eventosJornada",
+      "inversoLabel": "Eventos da jornada",
+      "inversoIcon": "IconTimeline",
+      "universalIdentifier": "11c40ea3-dd39-420d-9f0e-4b32ddee9220",
+      "inversoUid": "5139a7e5-cabd-463e-b7aa-809422367314"
+    },
+    {
+      "de": "compra",
+      "name": "pessoa",
+      "label": "Pessoa",
+      "icon": "IconUser",
+      "para": "person",
+      "inversoName": "compras",
+      "inversoLabel": "Compras",
+      "inversoIcon": "IconShoppingCart",
+      "universalIdentifier": "a417b738-721a-4591-93bb-502d9f9becdc",
+      "inversoUid": "cc20470e-3753-4778-88df-115c67fc8179"
+    },
+    {
+      "de": "compra",
+      "name": "oportunidade",
+      "label": "Oportunidade",
+      "icon": "IconTargetArrow",
+      "para": "opportunity",
+      "inversoName": "compras",
+      "inversoLabel": "Compras",
+      "inversoIcon": "IconShoppingCart",
+      "universalIdentifier": "f4a2996a-89f6-483c-a9b9-a785c72aebaf",
+      "inversoUid": "e7c0f1e5-e12f-4f6f-bf94-fe186776626a"
+    }
+  ],
+  "regras": [
+    {
+      "chave": "perdaExigeMotivo",
+      "objeto": "opportunity",
+      "nome": "Perda exige motivo",
+      "expressao": "comEtapa != 'PERDIDA' or isDefined(comMotivoPerda)",
+      "mensagem": "Escolha o motivo de perda antes de marcar como Perdida",
+      "campoErro": "comMotivoPerda",
+      "universalIdentifier": "c5f1663d-b587-46c7-9df2-d3bed828022b"
+    },
+    {
+      "chave": "ajusteExigeMotivo",
+      "objeto": "person",
+      "nome": "Ajuste de score exige motivo",
+      "expressao": "not isDefined(quaAjusteManual) or quaAjusteManual == 0 or isNonEmptyString(quaMotivoAjuste)",
+      "mensagem": "Explique o motivo do ajuste manual do score",
+      "campoErro": "quaMotivoAjuste",
+      "universalIdentifier": "b7d9033d-1b40-4e7a-b9d3-3fd1c659f8b7"
+    },
+    {
+      "chave": "ajusteDentroDoLimite",
+      "objeto": "person",
+      "nome": "Ajuste entre -20 e +20",
+      "expressao": "not isDefined(quaAjusteManual) or (quaAjusteManual >= -20 and quaAjusteManual <= 20)",
+      "mensagem": "O ajuste manual vai de -20 a +20",
+      "campoErro": "quaAjusteManual",
+      "universalIdentifier": "c11a128e-71f6-4dcc-9893-22d4b64639df"
+    }
+  ],
+  "views": [
+    {
+      "chave": "pipelineComercial",
+      "objeto": "opportunity",
+      "nome": "Pipeline Comercial",
+      "tipo": "KANBAN",
+      "icon": "IconLayoutKanban",
+      "agruparPor": "comEtapa",
+      "campos": [
+        "name",
+        "comCenarioEntrada",
+        "comTierEntrada",
+        "owner",
+        "comRotaSdr",
+        "comProdutoOfertado",
+        "comProximaAcaoEm"
+      ],
+      "universalIdentifier": "7ca96892-1c07-487c-a263-c88156100779",
+      "campoUids": {
+        "name": "b8376dd1-1bc7-404a-bf8e-51aaffc9913a",
+        "comCenarioEntrada": "41a28656-af77-4b63-a359-f505c863ae2d",
+        "comTierEntrada": "1569c28c-6af2-43a2-b1f5-6dc409d61a09",
+        "owner": "f2ec6491-6565-4480-a6cb-5a1e17ae87ab",
+        "comRotaSdr": "5d284320-05df-41a9-90b5-feb340530b1d",
+        "comProdutoOfertado": "29a7d9b0-8142-422b-950b-92a6141ecaaf",
+        "comProximaAcaoEm": "c2c59794-ae50-4847-a21d-b9ca1acb36ab"
+      },
+      "grupoUids": {
+        "NOVA": "2634e9ea-8424-41cf-b1e8-3612643f8ec6",
+        "CONTATADA": "ddd6c995-004f-4bf0-8f7e-67feb18b7d4b",
+        "CONECTADA": "900089c5-1fc3-486b-a831-747f9da9c6f5",
+        "PROPOSTA_RECEBIDA": "4e95164a-2db6-4172-9169-05662d453e81",
+        "GANHA": "4e87e931-bddc-41b5-a349-eabf2f0febd5",
+        "PERDIDA": "42b7e493-d3f9-451c-9d44-857ed5f6399f"
+      }
+    },
+    {
+      "chave": "leadsPorFaixa",
+      "objeto": "person",
+      "nome": "Leads por faixa",
+      "tipo": "KANBAN",
+      "icon": "IconMedal",
+      "agruparPor": "quaTier",
+      "campos": [
+        "name",
+        "quaScore",
+        "jorEtapaAtual",
+        "engResumoJornada",
+        "prdComprado"
+      ],
+      "universalIdentifier": "00716d0c-a5f8-4a68-b6b3-1832509e0ac5",
+      "campoUids": {
+        "name": "7afde9ff-252c-4c61-85d1-1cf859202960",
+        "quaScore": "2dccc956-2137-4103-836b-39a245fdb9ff",
+        "jorEtapaAtual": "14daf81c-d598-4d25-9db1-ef2c01ff0601",
+        "engResumoJornada": "8edcc341-561b-4694-b82b-215bf452b599",
+        "prdComprado": "a2112291-0071-4050-850d-36b3a0d2c051"
+      },
+      "grupoUids": {
+        "A": "55b7f6b6-0cfd-4690-8e50-4c2c861b6947",
+        "B": "e4e3c758-9bc0-4903-8c40-f1bb3010e10c",
+        "C": "9e0726f8-06f4-4e5e-bea5-f3737a85f3c1",
+        "D": "3c63616f-36c6-45b8-b3fb-a2d4cb296153",
+        "E": "fd25f8a6-2773-4402-8851-bba6453da7ef"
+      }
+    },
+    {
+      "chave": "todosEventos",
+      "objeto": "eventoJornada",
+      "nome": "Todos os eventos",
+      "tipo": "TABLE",
+      "icon": "IconTimeline",
+      "campos": [
+        "name",
+        "pessoa",
+        "tipo",
+        "etapa",
+        "fonte",
+        "ocorridoEm"
+      ],
+      "universalIdentifier": "01886542-f1d9-4c5a-81c7-91e071e33552",
+      "campoUids": {
+        "name": "1f1d2451-ddf6-4ee3-80a3-90d9c30e8524",
+        "pessoa": "95a47ac9-d4be-46f6-b81e-019f46481c68",
+        "tipo": "a7899379-a7c1-4ee3-9600-5b2dfb43ec6d",
+        "etapa": "9908d24f-b259-492b-9527-947b1fb02d01",
+        "fonte": "687688b1-c9f6-4d20-810f-5cd24ea61379",
+        "ocorridoEm": "58210043-a84e-4816-8a0f-5f687a9264d6"
+      }
+    },
+    {
+      "chave": "todasCompras",
+      "objeto": "compra",
+      "nome": "Todas as compras",
+      "tipo": "TABLE",
+      "icon": "IconShoppingCart",
+      "campos": [
+        "name",
+        "pessoa",
+        "produto",
+        "etapaVenda",
+        "valor",
+        "status",
+        "compradoEm"
+      ],
+      "universalIdentifier": "8d975063-8071-4a03-b99a-d8d5db0acd45",
+      "campoUids": {
+        "name": "72e3e99f-5f68-4b82-8291-19d8d14b9123",
+        "pessoa": "b5d4d227-f3b6-40c5-be3d-3451003ab9d6",
+        "produto": "ab421890-9989-46c6-8342-c5ba620d1a00",
+        "etapaVenda": "a9458ad2-6cd9-483d-8432-169525434480",
+        "valor": "a2689b2f-b25d-4ed5-9ca4-51b866cfc9d5",
+        "status": "69f3ebae-4e75-49e1-a1e6-5f306bd62943",
+        "compradoEm": "0438ebe3-2c5b-4bff-8563-86c43cba9e1c"
+      }
+    }
+  ]
+}
