@@ -1,0 +1,24 @@
+{
+  "name": "dose-comercial",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "App Twenty com o modelo do CRM Comercial da Dose Saudável",
+  "keywords": [
+    "twenty-app"
+  ],
+  "engines": {
+    "twenty": ">=2.73.0"
+  },
+  "scripts": {
+    "gerar": "node scripts/gerar-modelo.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "oxlint -c .oxlintrc.json ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "oxlint": "^0.16.0",
+    "twenty-sdk": "2.73.0",
+    "typescript": "^5.9.3"
+  }
+}
