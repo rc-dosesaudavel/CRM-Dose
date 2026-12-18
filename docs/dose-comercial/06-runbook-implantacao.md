@@ -10,7 +10,7 @@ Base: `packages/twenty-docker/` (Docker Compose oficial), [docs-dose/09](../../d
 |---|---|---|
 | Provedor e tamanho da VPS | A definir | Vitor |
 | Subdomínio do CRM (ex.: `crm.<domínio da Dose>`) | A definir | Raphael e Vitor |
-| Versão da imagem (`TAG`) | O repo é 2.74.0, mas a imagem mais nova publicada em 17/12 era `v2.73.0`. Usar `v2.73.0` até sair a 2.74; o app exige `>=2.73.0` | Raphael |
+| Versão da imagem (`TAG`) | `v2.74.0`, publicada no Docker Hub em 18/12, igual à versão do repo. O app exige `>=2.73.0` | Raphael |
 | Modelo do CRM | 0.2.0 na `main` (PR 7, mesclado em 17/12) | Raphael |
 | Front na Cloudflare | Opcional: a imagem do server já serve o front. Se usar a Cloudflare, `REACT_APP_SERVER_BASE_URL` aponta para o `SERVER_URL` abaixo | Raphael |
 
@@ -29,7 +29,7 @@ Base: `packages/twenty-docker/` (Docker Compose oficial), [docs-dose/09](../../d
 
 | Variável | Valor esperado |
 |---|---|
-| `TAG` | Versão fixa (ex.: `v2.73.0`), nunca `latest` |
+| `TAG` | `v2.74.0` (versão fixa), nunca `latest` |
 | `SERVER_URL` | `https://<subdomínio do CRM>` |
 | `PG_DATABASE_PASSWORD` | Gerar com `openssl rand -hex 32` (sem caractere especial) |
 | `ENCRYPTION_KEY` | Gerar com `openssl rand -base64 32`. Guardar no cofre: perdeu a chave, perdeu os tokens |
