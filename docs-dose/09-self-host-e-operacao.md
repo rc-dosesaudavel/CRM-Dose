@@ -33,6 +33,28 @@ Fonte: `packages/twenty-docker/.env.example`. A referência completa, com cerca 
 
 > **Segredos (regra DOSE):** `.env` real fica só no servidor ou no cofre, nunca no Git nem em doc.
 
+### Quais `.env.example` importam
+| Arquivo | Uso na Dose |
+|---|---|
+| `packages/twenty-docker/.env.example` | **Base do `.env` da VPS** |
+| `packages/twenty-server/.env.example` | Só catálogo das variáveis opcionais (e dev local) |
+| `packages/twenty-front/.env.example` | Só dev local; na VPS o front vem na imagem. Na Cloudflare, ver `REACT_APP_SERVER_BASE_URL` |
+| `twenty-e2e-testing`, `twenty-website`, `twenty-apps/public/call-recorder` | Não se aplicam |
+
+As variáveis de e-mail e de Google acima não vêm ligadas no compose: acrescente as linhas no
+`environment:` do `server` **e** do `worker` (já estão lá comentadas). URLs de retorno do OAuth
+Google: `${SERVER_URL}/auth/google/redirect` e `${SERVER_URL}/auth/google-apis/get-access-token`.
+Chaves de IA (`ANTHROPIC_API_KEY` etc.) podem ser postas depois pelo Admin Panel.
+
+Já têm padrão certo para a Dose (não definir): `IS_MULTIWORKSPACE_ENABLED=false`,
+`IS_WORKSPACE_CREATION_LIMITED_TO_SERVER_ADMINS=true`, `SIGN_IN_PREFILLED=false`,
+`AUTH_PASSWORD_ENABLED=true`, `IS_CONFIG_VARIABLES_IN_DB_ENABLED=true`.
+
+Não se aplicam: `IS_BILLING_ENABLED`/`BILLING_*`, `SUPPORT_*`, `CLOUDFLARE_*` (domínios
+personalizados de workspace), `ENTERPRISE_KEY`, `PEOPLE_DATA_LABS_API_KEY`,
+`CALENDAR_BOOKING_PAGE_ID`, `CLICKHOUSE_URL`. `EMAILING_DOMAIN_DRIVER`, `AWS_SES_*` e
+`RESEND_API_KEY` só se a Dose for disparar campanhas de e-mail pelo CRM.
+
 ### Documentação de instalação
 - `packages/twenty-docs/developers/self-host/capabilities/docker-compose.mdx`: mínimo de 2 GB de RAM, instalação com um único comando (`packages/twenty-docker/scripts/install.sh`), SSL e backup.
 - `.../setup.mdx`: OAuth, SMTP, S3, multi-workspace e jobs.
